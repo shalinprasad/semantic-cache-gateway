@@ -1,5 +1,4 @@
-data/
-results/
+results/.local_stack/
 .env
 .venv/
 __pycache__/

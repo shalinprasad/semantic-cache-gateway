@@ -1,0 +1,1000 @@
+{"seq": 1, "prompt": "How do I lose 15 kilograms in a period of 3 months?", "group_id": 91, "kind": "new"}
+{"seq": 2, "prompt": "How do I lose 15 kilograms in a period of 3 months?", "group_id": 91, "kind": "exact"}
+{"seq": 3, "prompt": "What is the best method of losing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 4, "prompt": "How do lose weight with healthy way?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 5, "prompt": "I started puberty at 14. I’m a male. I'm 15 years old. I have had no growth spurt. I'm expected to have one at 16. Is this normal?", "group_id": 181236, "kind": "new"}
+{"seq": 6, "prompt": "I'm a 13 year old boy. I'm 5.5 feet tall and I weigh 135 pounds. How do I lose weight and exercise more?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 7, "prompt": "I'm like 5′5 17 year old male, My mom used to be 5′4 and dad used to be 5′11. Is it possible for another growth spurt?", "group_id": 385605, "kind": "near_miss", "ref_prompt": "I started puberty at 14. I’m a male. I'm 15 years old. I have had no growth spurt. I'm expected to have one at 16. Is this normal?", "ref_group_id": 181236}
+{"seq": 8, "prompt": "What are the best was to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 9, "prompt": "What is the best method of losing weight?", "group_id": 91, "kind": "exact"}
+{"seq": 10, "prompt": "What is the best way to learn and master a computer programming language?", "group_id": 2371, "kind": "new"}
+{"seq": 11, "prompt": "I'm a 14 year old boy who is around 5.8 and I weigh about 106 pounds. I go to the gym and do weight training 3-5 times a week and eat lots of food. Am I under weight? If so, how do I gain weight?", "group_id": 305906, "kind": "near_miss", "ref_prompt": "I'm a 13 year old boy. I'm 5.5 feet tall and I weigh 135 pounds. How do I lose weight and exercise more?", "ref_group_id": 91}
+{"seq": 12, "prompt": "What are the best was to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 13, "prompt": "How can I loss 50 pounds of body weight in a healthy way and fast?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 14, "prompt": "What is a weight loss strategy that works?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 15, "prompt": "What are some of the visionary infrastructure projects of India?", "group_id": 223204, "kind": "new"}
+{"seq": 16, "prompt": "Which company should I join, since I got offer in Tech Mahindra & many small companies? Package in small company is 1 lakhs higher than tech Mahindra", "group_id": 423992, "kind": "new"}
+{"seq": 17, "prompt": "How can I efficiently lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 18, "prompt": "How do I lose 15 kilograms in a period of 3 months?", "group_id": 91, "kind": "exact"}
+{"seq": 19, "prompt": "What is the placement stats for B. Pharma at BIT Mesra?", "group_id": 229458, "kind": "near_miss", "ref_prompt": "Which company should I join, since I got offer in Tech Mahindra & many small companies? Package in small company is 1 lakhs higher than tech Mahindra", "ref_group_id": 423992}
+{"seq": 20, "prompt": "What are the best simple ways to loose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 21, "prompt": "Can people die from bulimia?", "group_id": 114340, "kind": "new"}
+{"seq": 22, "prompt": "How many people suffer from bulimia?", "group_id": 334874, "kind": "near_miss", "ref_prompt": "Can people die from bulimia?", "ref_group_id": 114340}
+{"seq": 23, "prompt": "How shall a girl who is 55 kg shall reduce weight up to 50 kg within 15 days?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 24, "prompt": "How can I lose 25 kg?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 25, "prompt": "How do lose weight with healthy way?", "group_id": 91, "kind": "exact"}
+{"seq": 26, "prompt": "What is the ideal way of loosing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 27, "prompt": "Why are there homeless people in USA?", "group_id": 250607, "kind": "new"}
+{"seq": 28, "prompt": "How do I lose 15 kilograms in a period of 3 months?", "group_id": 91, "kind": "exact"}
+{"seq": 29, "prompt": "Is it possible to make a ghost appear at school in front of you? How can you make a ghost appear in front of you during class or in school?", "group_id": 169824, "kind": "new"}
+{"seq": 30, "prompt": "How do I lose 45 pounds the easiest way if I have cravings?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 31, "prompt": "How do I lose 15 kilos?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 32, "prompt": "Can you train yourself to see ghosts?", "group_id": 376728, "kind": "near_miss", "ref_prompt": "Is it possible to make a ghost appear at school in front of you? How can you make a ghost appear in front of you during class or in school?", "ref_group_id": 169824}
+{"seq": 33, "prompt": "How do I lose 5 kg weight within 7 days?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 34, "prompt": "How do I lose 5 kg weight within 7 days?", "group_id": 91, "kind": "exact"}
+{"seq": 35, "prompt": "How do I get rid of acne and its spots?", "group_id": 2006, "kind": "new"}
+{"seq": 36, "prompt": "What is the best way to be in a calorie deficit and lose weight successfully?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 37, "prompt": "How do I get rid of acne and its spots?", "group_id": 2006, "kind": "exact"}
+{"seq": 38, "prompt": "How can I lose 15 kilos in one month?", "group_id": 33198, "kind": "near_miss", "ref_prompt": "How do I lose 15 kilos?", "ref_group_id": 91}
+{"seq": 39, "prompt": "What is the QuickBooks installation support phone number?", "group_id": 2693, "kind": "new"}
+{"seq": 40, "prompt": "What are the best way of loose the weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 41, "prompt": "What are the scopes of biotechnology?", "group_id": 4534, "kind": "new"}
+{"seq": 42, "prompt": "What are the best ways to lose weight? What is the best diet plan?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 43, "prompt": "How do I get rid of acne and its spots?", "group_id": 2006, "kind": "exact"}
+{"seq": 44, "prompt": "What is the funniest joke done on a programmer?", "group_id": 374163, "kind": "new"}
+{"seq": 45, "prompt": "How can I lose weight effectively?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 46, "prompt": "What are the funniest jokes of all times?", "group_id": 1431, "kind": "near_miss", "ref_prompt": "What is the funniest joke done on a programmer?", "ref_group_id": 374163}
+{"seq": 47, "prompt": "What are the ways of losing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 48, "prompt": "How can I efficiently lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 49, "prompt": "What will be the effect of note ban in real estate?", "group_id": 1519, "kind": "new"}
+{"seq": 50, "prompt": "How do I deal with family quarrels?", "group_id": 35145, "kind": "new"}
+{"seq": 51, "prompt": "What are the best way of loose the weight?", "group_id": 91, "kind": "exact"}
+{"seq": 52, "prompt": "How do you deal about family quarrels?", "group_id": 279908, "kind": "near_miss", "ref_prompt": "How do I deal with family quarrels?", "ref_group_id": 35145}
+{"seq": 53, "prompt": "What is the quickbooks customer support phone number USA?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 54, "prompt": "How will real estate prices be affected in India after banning of 500 and 1000 rupees notes?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 55, "prompt": "What is a good diet to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 56, "prompt": "How will real estate prices be affected in India after banning of 500 and 1000 rupees notes?", "group_id": 1519, "kind": "exact"}
+{"seq": 57, "prompt": "How is Uber doing in Calistoga, CA?", "group_id": 367687, "kind": "new"}
+{"seq": 58, "prompt": "\"How does this \"\"demonetisation of 500 & 1000 rupee notes\"\" help to reduce the price of real estate?\"", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 59, "prompt": "Is UBER available in Calistoga at 3 am?", "group_id": 158271, "kind": "near_miss", "ref_prompt": "How is Uber doing in Calistoga, CA?", "ref_group_id": 367687}
+{"seq": 60, "prompt": "How can I make a plan to lose 12-15 pounds in 2-3 months?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 61, "prompt": "\"How does this \"\"demonetisation of 500 & 1000 rupee notes\"\" help to reduce the price of real estate?\"", "group_id": 1519, "kind": "exact"}
+{"seq": 62, "prompt": "What is the white powdery stuff that leaks out of a AAA/AA battery if I accidentally submerge it in water?", "group_id": 365442, "kind": "new"}
+{"seq": 63, "prompt": "AS a entrepreneur & inventor What is the future scope of mechanical engineering?", "group_id": 377888, "kind": "new"}
+{"seq": 64, "prompt": "What would happen if all humans suddenly become bichromatic instead of trichromatic?", "group_id": 171305, "kind": "near_miss", "ref_prompt": "AS a entrepreneur & inventor What is the future scope of mechanical engineering?", "ref_group_id": 377888}
+{"seq": 65, "prompt": "How does the demonetized notes of 500 and 1000 effect the real estate?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 66, "prompt": "How will the decision of scrapping INR 500 and INR 1000 notes affect real estate prices?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 67, "prompt": "What are some ways to lose weight fast?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 68, "prompt": "What is the code procedure to create a advertisements using plsql?", "group_id": 148757, "kind": "new"}
+{"seq": 69, "prompt": "What is the best joke ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 70, "prompt": "What is the code procedure to create a advertisements?", "group_id": 360444, "kind": "near_miss", "ref_prompt": "What is the code procedure to create a advertisements using plsql?", "ref_group_id": 148757}
+{"seq": 71, "prompt": "How shall a girl who is 55 kg shall reduce weight up to 50 kg within 15 days?", "group_id": 91, "kind": "exact"}
+{"seq": 72, "prompt": "How does Demonetisation of 1000 and 500 rupees notes affect real estate industry?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 73, "prompt": "How can I efficiently lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 74, "prompt": "If someone gives you $ 1 billion and asks you to spend it in 1 day, how will you spend it?", "group_id": 14667, "kind": "new"}
+{"seq": 75, "prompt": "How do i lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 76, "prompt": "How do I remove pimple?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 77, "prompt": "What is (a+b) ^ (1/2)?", "group_id": 10486, "kind": "new"}
+{"seq": 78, "prompt": "How shall a girl who is 55 kg shall reduce weight up to 50 kg within 15 days?", "group_id": 91, "kind": "exact"}
+{"seq": 79, "prompt": "If [math]a^2+b^2=2[/math] and [math]c^2+d^2=1[/math] then the value of [math](ad-bc)^2+ (ac+bd)^2[/math] is equal to?", "group_id": 264775, "kind": "near_miss", "ref_prompt": "What is (a+b) ^ (1/2)?", "ref_group_id": 10486}
+{"seq": 80, "prompt": "How should I get rid of extra fat?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 81, "prompt": "What are the best ways to earn money from home?", "group_id": 179, "kind": "new"}
+{"seq": 82, "prompt": "Is it possible to fart while sleeping?", "group_id": 394241, "kind": "new"}
+{"seq": 83, "prompt": "What will be the effect of note ban in real estate?", "group_id": 1519, "kind": "exact"}
+{"seq": 84, "prompt": "Which is the best QuickBooks data recovery support number in New York?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 85, "prompt": "How do you stop farting in your sleep?", "group_id": 192151, "kind": "near_miss", "ref_prompt": "Is it possible to fart while sleeping?", "ref_group_id": 394241}
+{"seq": 86, "prompt": "Tell a joke that the funniest you have heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 87, "prompt": "What's the best, most effective tips for losing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 88, "prompt": "What are the ways of losing weight?", "group_id": 91, "kind": "exact"}
+{"seq": 89, "prompt": "How do I start planning for losing fat?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 90, "prompt": "\"Why is my question marked as “needing improvement\"\"?\"", "group_id": 5589, "kind": "new"}
+{"seq": 91, "prompt": "Why was this question marked as needing improvement?", "group_id": 147488, "kind": "near_miss", "ref_prompt": "\"Why is my question marked as “needing improvement\"\"?\"", "ref_group_id": 5589}
+{"seq": 92, "prompt": "How can I make money online quickly and easily?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 93, "prompt": "Can I earn money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 94, "prompt": "How can I loss 50 pounds of body weight in a healthy way and fast?", "group_id": 91, "kind": "exact"}
+{"seq": 95, "prompt": "Which is the Leading SEO ‪Company‬ in ‪Delhi‬?", "group_id": 1534, "kind": "new"}
+{"seq": 96, "prompt": "What are some permanent ways of getting rid of acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 97, "prompt": "What is the best programming language to know?", "group_id": 1395, "kind": "new"}
+{"seq": 98, "prompt": "What are the best way of loose the weight?", "group_id": 91, "kind": "exact"}
+{"seq": 99, "prompt": "Which questions from you were marked as needing improvement?", "group_id": 34512, "kind": "near_miss", "ref_prompt": "Why was this question marked as needing improvement?", "ref_group_id": 147488}
+{"seq": 100, "prompt": "How would scrapping Rs 500 and 1000 notes affect the real estate sector?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 101, "prompt": "What is the QuickBooks installation support phone number?", "group_id": 2693, "kind": "exact"}
+{"seq": 102, "prompt": "How do l see who viewed my videos on Instagram?", "group_id": 552, "kind": "new"}
+{"seq": 103, "prompt": "Will real estate and prices of essential goods come down in India after the ban of 500 and 1000 notes?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 104, "prompt": "How do I find out on which day I created my Instagram account?", "group_id": 103249, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 105, "prompt": "In what order should I learn programming languages?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 106, "prompt": "If cigarettes, alcohol, fire crackers etc are harmful to health, why are they still manufactured? Why doesn't the government stop its production?", "group_id": 316409, "kind": "new"}
+{"seq": 107, "prompt": "How can I earn money on internet?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 108, "prompt": "Women: What do girls wish girls knew?", "group_id": 129869, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 109, "prompt": "What should you do if you want to lose a lot of weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 110, "prompt": "How's the school of natural sciences at SNU?", "group_id": 360320, "kind": "new"}
+{"seq": 111, "prompt": "How do lose weight with healthy way?", "group_id": 91, "kind": "exact"}
+{"seq": 112, "prompt": "How do I get rid of my acne and get nice skin?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 113, "prompt": "Which is the Leading SEO ‪Company‬ in ‪Delhi‬?", "group_id": 1534, "kind": "exact"}
+{"seq": 114, "prompt": "I'm overweight. How can I begin to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 115, "prompt": "Instagram (product): How can I login to Instagram if I don't remember the password, and I dont know the email address that was used to set up the account?", "group_id": 6995, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 116, "prompt": "How can I lose weight safely?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 117, "prompt": "Why is Quora asking me to edit 'my' question, which I never asked?", "group_id": 5645, "kind": "new"}
+{"seq": 118, "prompt": "Tell a joke that the funniest you have heard?", "group_id": 1431, "kind": "exact"}
+{"seq": 119, "prompt": "I want to kill but I don't want to hurt any living creature. What should I do to feel satisfied?", "group_id": 184351, "kind": "new"}
+{"seq": 120, "prompt": "How can I earn money online from home only?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 121, "prompt": "How do i lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 122, "prompt": "What should we answer when a HR questions why should we hire you?", "group_id": 4023, "kind": "new"}
+{"seq": 123, "prompt": "What is the easiest way to earn money from online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 124, "prompt": "How can I see who the views on my Facebook videos?", "group_id": 361115, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 125, "prompt": "How can one make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 126, "prompt": "What will happen if I squeeze lemon in my eye?", "group_id": 85441, "kind": "new"}
+{"seq": 127, "prompt": "Which programming language should I learn according to today's market trends? C, C++ or Python?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 128, "prompt": "What is the best programming language to know?", "group_id": 1395, "kind": "exact"}
+{"seq": 129, "prompt": "How do I see the list of people I have blocked on Instagram?", "group_id": 84112, "kind": "near_miss", "ref_prompt": "Instagram (product): How can I login to Instagram if I don't remember the password, and I dont know the email address that was used to set up the account?", "ref_group_id": 6995}
+{"seq": 130, "prompt": "What are some of the best jokes you've ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 131, "prompt": "If war happen between India and Pakistan, then what could be the impact on Indian economy and stock market?", "group_id": 7646, "kind": "new"}
+{"seq": 132, "prompt": "What are some good ways to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 133, "prompt": "What are the best movies on Netflix streaming?", "group_id": 32922, "kind": "new"}
+{"seq": 134, "prompt": "I'm fat. How do I lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 135, "prompt": "Spotify: What is happening to my Playlists?", "group_id": 173958, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 136, "prompt": "How do lose weight with healthy way?", "group_id": 91, "kind": "exact"}
+{"seq": 137, "prompt": "How do i lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 138, "prompt": "What should I do to increase my stamina?", "group_id": 70058, "kind": "new"}
+{"seq": 139, "prompt": "How do I lose weight from 70 to 50?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 140, "prompt": "Why are basically all of my questions on Quora marked as 'needing improvement'? Am I that bad?", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 141, "prompt": "Which books are best for learning C Language?", "group_id": 653, "kind": "new"}
+{"seq": 142, "prompt": "How do I lose weight ayurvedically?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 143, "prompt": "How do i lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 144, "prompt": "What is the best way to reduce body weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 145, "prompt": "Should I apply for pan card online or offline?", "group_id": 1716, "kind": "new"}
+{"seq": 146, "prompt": "If I delete my OkCupid account, can I create another one with the same email account?", "group_id": 125144, "kind": "near_miss", "ref_prompt": "Instagram (product): How can I login to Instagram if I don't remember the password, and I dont know the email address that was used to set up the account?", "ref_group_id": 6995}
+{"seq": 147, "prompt": "What should I do to make money online in India?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 148, "prompt": "How do I get rid of my acne and get nice skin?", "group_id": 2006, "kind": "exact"}
+{"seq": 149, "prompt": "How can I lose my weight from 55 kg to 50 kg within two month?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 150, "prompt": "Should India declare war against Pakistan?", "group_id": 3077, "kind": "new"}
+{"seq": 151, "prompt": "How do you uninstall K9 without a password?", "group_id": 122424, "kind": "near_miss", "ref_prompt": "Instagram (product): How can I login to Instagram if I don't remember the password, and I dont know the email address that was used to set up the account?", "ref_group_id": 6995}
+{"seq": 152, "prompt": "What should you do if you want to lose a lot of weight?", "group_id": 91, "kind": "exact"}
+{"seq": 153, "prompt": "Any online detective consultancy service in India?", "group_id": 354009, "kind": "new"}
+{"seq": 154, "prompt": "What is a way to make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 155, "prompt": "How do I recover a hacked instagram?", "group_id": 7169, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 156, "prompt": "How can I slowly lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 157, "prompt": "I am ugly and fat, how to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 158, "prompt": "Which is the Leading SEO ‪Company‬ in ‪Delhi‬?", "group_id": 1534, "kind": "exact"}
+{"seq": 159, "prompt": "How can I cure my hormonal acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 160, "prompt": "What is the difference between front and back end?", "group_id": 10561, "kind": "new"}
+{"seq": 161, "prompt": "How do I get rid of acne on my face? I workout daily and wash my face twice a day.", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 162, "prompt": "Is there an app where I can see who views or has viewed my Instagram page?", "group_id": 279773, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 163, "prompt": "What is the best programming language to know?", "group_id": 1395, "kind": "exact"}
+{"seq": 164, "prompt": "What are your top ten favorite books?", "group_id": 2205, "kind": "new"}
+{"seq": 165, "prompt": "Is U.S. foreign policy in the Middle East hypocritical?", "group_id": 304527, "kind": "new"}
+{"seq": 166, "prompt": "What is the most valuable programming language for the future to learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 167, "prompt": "What is the quickbooks customer support phone number USA?", "group_id": 2693, "kind": "exact"}
+{"seq": 168, "prompt": "Are there apps that allow you to see who has been viewing your Instagram if they're not a follower?", "group_id": 359921, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 169, "prompt": "How do I stop being fat?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 170, "prompt": "What is the most innovative app with an innovative idea?", "group_id": 83424, "kind": "new"}
+{"seq": 171, "prompt": "Which is the best programming language for a beginner to learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 172, "prompt": "What is your absolute most favorite book of all time and why? Any suggestions?", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 173, "prompt": "Where can you learn ethical hacking?", "group_id": 36996, "kind": "new"}
+{"seq": 174, "prompt": "What should I do to learn programming? Can anyone suggest to me the best way?", "group_id": 2371, "kind": "paraphrase"}
+{"seq": 175, "prompt": "Tell a joke that the funniest you have heard?", "group_id": 1431, "kind": "exact"}
+{"seq": 176, "prompt": "Will property prices go down after demonetization in India? If yes, how?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 177, "prompt": "How is Facebook making money through Instagram?", "group_id": 220935, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 178, "prompt": "What should I do to learn programming? Can anyone suggest to me the best way?", "group_id": 2371, "kind": "exact"}
+{"seq": 179, "prompt": "How can someone be the best thing and the worst thing that has happened to you?", "group_id": 4187, "kind": "new"}
+{"seq": 180, "prompt": "How do you get started learning programming?", "group_id": 2371, "kind": "paraphrase"}
+{"seq": 181, "prompt": "What would be a key to success?", "group_id": 47575, "kind": "new"}
+{"seq": 182, "prompt": "How do I make money online without spending money?", "group_id": 1255, "kind": "near_miss", "ref_prompt": "What is the easiest way to earn money from online?", "ref_group_id": 179}
+{"seq": 183, "prompt": "How do I lose 45 pounds the easiest way if I have cravings?", "group_id": 91, "kind": "exact"}
+{"seq": 184, "prompt": "How do I get rid of scalp acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 185, "prompt": "What will be impact of 500 / 1000 notes ban on real estate?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 186, "prompt": "Why have human beings evolved more than any other beings on Earth?", "group_id": 3738, "kind": "new"}
+{"seq": 187, "prompt": "How can I earn from online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 188, "prompt": "How do I reduce my weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 189, "prompt": "What is the quickbooks customer support phone number USA?", "group_id": 2693, "kind": "exact"}
+{"seq": 190, "prompt": "How do I delete an Instagram account if I don't know the email or password?", "group_id": 29666, "kind": "near_miss", "ref_prompt": "Instagram (product): How can I login to Instagram if I don't remember the password, and I dont know the email address that was used to set up the account?", "ref_group_id": 6995}
+{"seq": 191, "prompt": "Which are the famous caves in Chhattisgarh?", "group_id": 54985, "kind": "new"}
+{"seq": 192, "prompt": "\"How does this \"\"demonetisation of 500 & 1000 rupee notes\"\" help to reduce the price of real estate?\"", "group_id": 1519, "kind": "exact"}
+{"seq": 193, "prompt": "How do I learn Ethical hacking as a beginner?", "group_id": 36996, "kind": "paraphrase"}
+{"seq": 194, "prompt": "How can I earn money online at home?", "group_id": 316055, "kind": "near_miss", "ref_prompt": "How do I make money online without spending money?", "ref_group_id": 1255}
+{"seq": 195, "prompt": "How can I earn money online, seriously?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 196, "prompt": "How to start contributing to the  Projects in Github?", "group_id": 2160, "kind": "new"}
+{"seq": 197, "prompt": "What does it mean when it says my answer has been collapsed?", "group_id": 3820, "kind": "new"}
+{"seq": 198, "prompt": "What are the best was to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 199, "prompt": "What are the chances of war between India and Pakistan and its effects on India's economy?", "group_id": 7646, "kind": "paraphrase"}
+{"seq": 200, "prompt": "How do I make money from home?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 201, "prompt": "Can Vitamin C pills cause a miscarriage?", "group_id": 73253, "kind": "new"}
+{"seq": 202, "prompt": "How can I get rid of my acne caused by stress?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 203, "prompt": "Is it easy to be hacked on Instagram?", "group_id": 361400, "kind": "near_miss", "ref_prompt": "How do I recover a hacked instagram?", "ref_group_id": 7169}
+{"seq": 204, "prompt": "How can you lose weight fast in a healthy way?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 205, "prompt": "Who won the first presidential debate September 2016?", "group_id": 17854, "kind": "new"}
+{"seq": 206, "prompt": "Why does Quora always flag my questions that are well formed, fit within the ridiculous length, etc.?", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 207, "prompt": "How can I lose weight safely?", "group_id": 91, "kind": "exact"}
+{"seq": 208, "prompt": "Which is the Leading SEO ‪Company‬ in ‪Delhi‬?", "group_id": 1534, "kind": "exact"}
+{"seq": 209, "prompt": "How can one burn off pounds of body fat?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 210, "prompt": "What was reaction of foreign press & aviation experts to LCA Tejas after Bahrain air show?", "group_id": 113751, "kind": "new"}
+{"seq": 211, "prompt": "How could I make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 212, "prompt": "What is the best programming language to know?", "group_id": 1395, "kind": "exact"}
+{"seq": 213, "prompt": "How can I start making money using internet?", "group_id": 179, "kind": "near_miss", "ref_prompt": "How do I make money online without spending money?", "ref_group_id": 1255}
+{"seq": 214, "prompt": "What are the two major types of cells? What function do they serve?", "group_id": 409673, "kind": "new"}
+{"seq": 215, "prompt": "\"Why are so many questions from students and non-native speakers marked as \"\"needing improvement\"\"?\"", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 216, "prompt": "What is an easy way make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 217, "prompt": "How can I learn much about making money online?", "group_id": 39694, "kind": "near_miss", "ref_prompt": "How do I make money online without spending money?", "ref_group_id": 1255}
+{"seq": 218, "prompt": "Why is Aamir Khan not attending any awards functions?", "group_id": 105442, "kind": "new"}
+{"seq": 219, "prompt": "How do I reduce my weight?", "group_id": 91, "kind": "exact"}
+{"seq": 220, "prompt": "What would be a realistic plan to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 221, "prompt": "How can I earn money online from home only?", "group_id": 179, "kind": "exact"}
+{"seq": 222, "prompt": "How do I get rid of acne and acne causes?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 223, "prompt": "Which one is the best romantic movie?", "group_id": 288, "kind": "new"}
+{"seq": 224, "prompt": "What is the most effective everlasting method of losing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 225, "prompt": "How do I make money without using internet and without any investment?", "group_id": 102354, "kind": "near_miss", "ref_prompt": "How can I start making money using internet?", "ref_group_id": 179}
+{"seq": 226, "prompt": "What programming languages are best to learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 227, "prompt": "What are the best online courses that teaches you to draw with ink?", "group_id": 2779, "kind": "new"}
+{"seq": 228, "prompt": "Which one is the best romantic movie?", "group_id": 288, "kind": "exact"}
+{"seq": 229, "prompt": "What is the funniest joke you have read or herd? Com on share with others also", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 230, "prompt": "Which is the most shocking and unexpected moment in your life?", "group_id": 299777, "kind": "new"}
+{"seq": 231, "prompt": "Can someone tell if I am looking at their Instagram?", "group_id": 47660, "kind": "near_miss", "ref_prompt": "How do l see who viewed my videos on Instagram?", "ref_group_id": 552}
+{"seq": 232, "prompt": "How do the real estate prices get affected by the Indian Government's decision to de-monetize 500 and 1000 notes?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 233, "prompt": "I've been texting with this girl for a while now and I always have to text her first, no matter what. If I don't text her, we don't talk at all. What does it mean?", "group_id": 356885, "kind": "new"}
+{"seq": 234, "prompt": "How can I make money online quickly and easily?", "group_id": 179, "kind": "exact"}
+{"seq": 235, "prompt": "What are the most important programming languages to learn nowadays?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 236, "prompt": "I got locked out of my Instagram I've had for six years. I don't remember what email I used to set it up. Is there any other way to get back in it?", "group_id": 285813, "kind": "near_miss", "ref_prompt": "Instagram (product): How can I login to Instagram if I don't remember the password, and I dont know the email address that was used to set up the account?", "ref_group_id": 6995}
+{"seq": 237, "prompt": "Which medical test series is better, Allen or Aakash?", "group_id": 40480, "kind": "new"}
+{"seq": 238, "prompt": "What is the best programming language for beginners to learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 239, "prompt": "What should we answer when a HR questions why should we hire you?", "group_id": 4023, "kind": "exact"}
+{"seq": 240, "prompt": "How do I get rid of pimples on my face?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 241, "prompt": "Can you offer me any advice on how to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 242, "prompt": "Why do so many Instagram accounts get hacked?", "group_id": 297165, "kind": "near_miss", "ref_prompt": "How do I recover a hacked instagram?", "ref_group_id": 7169}
+{"seq": 243, "prompt": "What are elementary particles?", "group_id": 241774, "kind": "new"}
+{"seq": 244, "prompt": "What will be impact of 500 / 1000 notes ban on real estate?", "group_id": 1519, "kind": "exact"}
+{"seq": 245, "prompt": "What are some easy ways to earn money Without doing any hard work?", "group_id": 1011, "kind": "new"}
+{"seq": 246, "prompt": "Which is the best QuickBooks data recovery support number in New York?", "group_id": 2693, "kind": "exact"}
+{"seq": 247, "prompt": "How do I lose fats and excessive weight from body?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 248, "prompt": "How can I make money online consistently?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 249, "prompt": "I registered in JNTUH site for OD. Now It says that the password is wrong and the mail sending has failed when I tried to recover it. How can I login?", "group_id": 349423, "kind": "new"}
+{"seq": 250, "prompt": "How will abolishing Rs. 500 and Rs. 1000 notes affect the real estate businesses in India?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 251, "prompt": "How do I get rid of scalp acne?", "group_id": 2006, "kind": "exact"}
+{"seq": 252, "prompt": "What are the best aspects of living in Amadora, Portugal as a young adult?", "group_id": 148605, "kind": "near_miss", "ref_prompt": "How's the school of natural sciences at SNU?", "ref_group_id": 360320}
+{"seq": 253, "prompt": "The best way for weight loss?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 254, "prompt": "What is the best weight loss method?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 255, "prompt": "Are property prices finally going down?", "group_id": 303755, "kind": "near_miss", "ref_prompt": "Will property prices go down after demonetization in India? If yes, how?", "ref_group_id": 1519}
+{"seq": 256, "prompt": "How do I learn math online?", "group_id": 11808, "kind": "new"}
+{"seq": 257, "prompt": "How should I earn money online working from home?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 258, "prompt": "What is the best way to learn to code? And the best language to learn?", "group_id": 2371, "kind": "paraphrase"}
+{"seq": 259, "prompt": "What are some of the best jokes you've ever heard?", "group_id": 1431, "kind": "exact"}
+{"seq": 260, "prompt": "How do I deal with people who speak mean things behind my back?", "group_id": 40716, "kind": "new"}
+{"seq": 261, "prompt": "Do Muslim men need the permission of his first wife to marry a second wife?", "group_id": 241556, "kind": "new"}
+{"seq": 262, "prompt": "What are the best ways to make money online?", "group_id": 179, "kind": "near_miss", "ref_prompt": "How do I make money online without spending money?", "ref_group_id": 1255}
+{"seq": 263, "prompt": "What is your favorite book of all time and why?", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 264, "prompt": "Can I make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 265, "prompt": "How do I lose 5 kg weight within 7 days?", "group_id": 91, "kind": "exact"}
+{"seq": 266, "prompt": "How do you find out if someone is active on dating websites?", "group_id": 24176, "kind": "new"}
+{"seq": 267, "prompt": "Which programming language is the best nowadays?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 268, "prompt": "Which is the best QuickBooks data recovery support number in New York?", "group_id": 2693, "kind": "exact"}
+{"seq": 269, "prompt": "How do I permanently delete Facebook account?", "group_id": 19954, "kind": "new"}
+{"seq": 270, "prompt": "What are good programming language to start with before I advance?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 271, "prompt": "How do I suck it up and lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 272, "prompt": "How can i make money online easily?", "group_id": 179, "kind": "near_miss", "ref_prompt": "How do I make money online without spending money?", "ref_group_id": 1255}
+{"seq": 273, "prompt": "I want to lose weight, can you tell me some tips to help me?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 274, "prompt": "Which programming language is the best nowadays?", "group_id": 1395, "kind": "exact"}
+{"seq": 275, "prompt": "How do people deal with boredom?", "group_id": 535, "kind": "new"}
+{"seq": 276, "prompt": "How do I get traffic using Instagram?", "group_id": 128654, "kind": "near_miss", "ref_prompt": "Instagram (product): How can I login to Instagram if I don't remember the password, and I dont know the email address that was used to set up the account?", "ref_group_id": 6995}
+{"seq": 277, "prompt": "Why do some questions on Quora have answers, but the answers aren't shown?", "group_id": 3820, "kind": "paraphrase"}
+{"seq": 278, "prompt": "How long does it take for meth to not show in a UA if smoked?", "group_id": 1745, "kind": "new"}
+{"seq": 279, "prompt": "How do I get rid of acne and its spots?", "group_id": 2006, "kind": "exact"}
+{"seq": 280, "prompt": "What are the easiest ways to make good money using the Internet?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 281, "prompt": "Can people see I watched their videos while stalking them on instagram?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 282, "prompt": "What's the easiest way to make money online?", "group_id": 179, "kind": "near_miss", "ref_prompt": "How can I learn much about making money online?", "ref_group_id": 39694}
+{"seq": 283, "prompt": "What is the best way to imagine the vast universe?", "group_id": 16384, "kind": "new"}
+{"seq": 284, "prompt": "How do I remove pimple?", "group_id": 2006, "kind": "exact"}
+{"seq": 285, "prompt": "How do I to get rid of acne scars?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 286, "prompt": "How do I reduce body weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 287, "prompt": "What are the best simple ways to loose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 288, "prompt": "Can regular masturbation cause lack of sperm with age?", "group_id": 9092, "kind": "new"}
+{"seq": 289, "prompt": "Which companies in India offers onsite opportunities for sales professionals?", "group_id": 128429, "kind": "new"}
+{"seq": 290, "prompt": "What will be the effect of banning 500 and 1000 notes on gold rate and real estate?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 291, "prompt": "How can I make money online for free?", "group_id": 1255, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 292, "prompt": "Why are basically all of my questions on Quora marked as 'needing improvement'? Am I that bad?", "group_id": 5589, "kind": "exact"}
+{"seq": 293, "prompt": "What should I do to remove pimples from face?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 294, "prompt": "What is the best scripting language to learn today?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 295, "prompt": "How do I introduce myself in an interview at school?", "group_id": 86413, "kind": "new"}
+{"seq": 296, "prompt": "How can I earn money from internet?", "group_id": 158900, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 297, "prompt": "What should I do to learn about web programming and design?", "group_id": 315474, "kind": "new"}
+{"seq": 298, "prompt": "How long after smoking a small amount of meth is it first detected in a urine test?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 299, "prompt": "How do I reduce body weight?", "group_id": 91, "kind": "exact"}
+{"seq": 300, "prompt": "How do I start learning and practicing programming?", "group_id": 2371, "kind": "paraphrase"}
+{"seq": 301, "prompt": "How do I start learning programming while having a full time job?", "group_id": 2371, "kind": "paraphrase"}
+{"seq": 302, "prompt": "How do I steal money online quickly?", "group_id": 60163, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 303, "prompt": "How many Indian girls in India drink alcohol?", "group_id": 265343, "kind": "new"}
+{"seq": 304, "prompt": "How do l see who viewed my videos on Instagram?", "group_id": 552, "kind": "exact"}
+{"seq": 305, "prompt": "I love food and have a big appetite. I'm also quite busy. What tips can you give me to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 306, "prompt": "What is it like for an Indian to live and settle down in Japan?", "group_id": 57713, "kind": "new"}
+{"seq": 307, "prompt": "How can I cure my hormonal acne?", "group_id": 2006, "kind": "exact"}
+{"seq": 308, "prompt": "How should one change their diet to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 309, "prompt": "If war occurs between India and Pakistan what will be its effect on the rest of country?", "group_id": 7646, "kind": "paraphrase"}
+{"seq": 310, "prompt": "How do I can connect to a WiFi hot spot without knowing its password?", "group_id": 168044, "kind": "near_miss", "ref_prompt": "Instagram (product): How can I login to Instagram if I don't remember the password, and I dont know the email address that was used to set up the account?", "ref_group_id": 6995}
+{"seq": 311, "prompt": "What are the top bengali novels?", "group_id": 109116, "kind": "new"}
+{"seq": 312, "prompt": "Could you please give some weight loss advice for me and my husband?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 313, "prompt": "How do I make money from home?", "group_id": 179, "kind": "exact"}
+{"seq": 314, "prompt": "How can I see who viewed my video I just posted on Instagram?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 315, "prompt": "Which are some options for making money online?", "group_id": 309453, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 316, "prompt": "What are some wise/funny things said by Phoebe Buffay?", "group_id": 219307, "kind": "new"}
+{"seq": 317, "prompt": "How to start contributing to the  Projects in Github?", "group_id": 2160, "kind": "exact"}
+{"seq": 318, "prompt": "What is the rationale behind starting a 2000 Rs note?", "group_id": 39153, "kind": "new"}
+{"seq": 319, "prompt": "What is the impact of 'Modi' fied currency notes of INR 500/INR 1000 denomination on Real estate?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 320, "prompt": "How should I lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 321, "prompt": "How do you get rid of acne scars on your chest?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 322, "prompt": "What are the best ways to earn money from home?", "group_id": 179, "kind": "exact"}
+{"seq": 323, "prompt": "How should I get rid of warts permanently?", "group_id": 87175, "kind": "near_miss", "ref_prompt": "What are some permanent ways of getting rid of acne?", "ref_group_id": 2006}
+{"seq": 324, "prompt": "What's the difference between the Z-series, B-series and H-series motherboard?", "group_id": 385188, "kind": "new"}
+{"seq": 325, "prompt": "Which book is your favorite?", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 326, "prompt": "Is Donald Trump secretly working for Hillary by intentionally acting stupid so that people vote for Hillary and if so, why?", "group_id": 6024, "kind": "new"}
+{"seq": 327, "prompt": "What are ways to make money online at home?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 328, "prompt": "What will be the impact on property prices due to the scrapping of Rs 500 and Rs 1000 notes?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 329, "prompt": "What is the QuickBooks installation support phone number?", "group_id": 2693, "kind": "exact"}
+{"seq": 330, "prompt": "What are ways to earn money online and offline?", "group_id": 169889, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 331, "prompt": "Reddit (website): When a subreddit, like /r/DarkNetMarkets, gets in trouble, then does this result in numerous users deleting their posts from the subreddit?", "group_id": 426683, "kind": "new"}
+{"seq": 332, "prompt": "What can I do to lose 20 pounds?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 333, "prompt": "How can I make a plan to lose 12-15 pounds in 2-3 months?", "group_id": 91, "kind": "exact"}
+{"seq": 334, "prompt": "What is the Best way to build a web application?", "group_id": 100840, "kind": "new"}
+{"seq": 335, "prompt": "Will abolishing 1000 and 500 currency note affect property prices?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 336, "prompt": "How will the ban of 500 and 1000 rs notes will affect land prices?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 337, "prompt": "Which is the best QuickBooks data recovery support number in New York?", "group_id": 2693, "kind": "exact"}
+{"seq": 338, "prompt": "How do we make money online?", "group_id": 179, "kind": "near_miss", "ref_prompt": "How can I make money online for free?", "ref_group_id": 1255}
+{"seq": 339, "prompt": "How do I get rid of acne naturally?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 340, "prompt": "What variations are there to Santa Claus around the world?", "group_id": 177161, "kind": "new"}
+{"seq": 341, "prompt": "How can I see my video on Instagram?", "group_id": 320374, "kind": "near_miss", "ref_prompt": "How can I see who viewed my video I just posted on Instagram?", "ref_group_id": 552}
+{"seq": 342, "prompt": "What are best novels to read?", "group_id": 10962, "kind": "new"}
+{"seq": 343, "prompt": "What is the best way to reduce body weight?", "group_id": 91, "kind": "exact"}
+{"seq": 344, "prompt": "Which is the best QuickBooks Hosting Support Number in New York?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 345, "prompt": "How do I write a letter through someone?", "group_id": 101129, "kind": "new"}
+{"seq": 346, "prompt": "I'm 12 and at 60 kg and about 144 cm how do I lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 347, "prompt": "How do you earn money online without having to think?", "group_id": 42622, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 348, "prompt": "What's the best joke you have ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 349, "prompt": "Which is the best QuickBooks data recovery support number in New York?", "group_id": 2693, "kind": "exact"}
+{"seq": 350, "prompt": "What are the most useful programming languages to learn today (April 7, 2016)?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 351, "prompt": "Is it possible to hack WhatsApp?", "group_id": 2944, "kind": "new"}
+{"seq": 352, "prompt": "How many languages need for computer programming and which is the best?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 353, "prompt": "Is there a way to remotely access a mobile from another mobile phone?", "group_id": 99376, "kind": "new"}
+{"seq": 354, "prompt": "How can I see who viewed my video I just posted on Instagram?", "group_id": 552, "kind": "exact"}
+{"seq": 355, "prompt": "What's the easiest way to make money NOT online?", "group_id": 187146, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 356, "prompt": "I know nothing about programming. What is the best way and the best language to start learning how to program?", "group_id": 2371, "kind": "paraphrase"}
+{"seq": 357, "prompt": "How does demonetization of the 500 and 1000 notes bring down the real estate price?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 358, "prompt": "\"What industries have been doing \"\"data science\"\" for far longer than the term \"\"data science\"\" has been around?\"", "group_id": 90366, "kind": "new"}
+{"seq": 359, "prompt": "How do people deal with boredom?", "group_id": 535, "kind": "exact"}
+{"seq": 360, "prompt": "How did you cure your acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 361, "prompt": "Is being as a gay a psychological disorder? Can we fix by councelling?", "group_id": 83766, "kind": "new"}
+{"seq": 362, "prompt": "I smoked meth today; will it show up for a UA for my parole in six days' time?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 363, "prompt": "What are the easy ways to earn money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 364, "prompt": "How do I make money online for free in Spain?", "group_id": 67304, "kind": "near_miss", "ref_prompt": "How can I make money online for free?", "ref_group_id": 1255}
+{"seq": 365, "prompt": "How do I reduce body weight?", "group_id": 91, "kind": "exact"}
+{"seq": 366, "prompt": "What is the most over rated thing?", "group_id": 66105, "kind": "new"}
+{"seq": 367, "prompt": "How do I lose 15 kilograms in a period of 3 months?", "group_id": 91, "kind": "exact"}
+{"seq": 368, "prompt": "What is the best language to learn programming?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 369, "prompt": "What are some workouts that improve arm strength for arm wrestling?", "group_id": 59367, "kind": "new"}
+{"seq": 370, "prompt": "What is your way of making money online?", "group_id": 369411, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 371, "prompt": "How can I really start losing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 372, "prompt": "How do I lose 15 kilograms in a period of 3 months?", "group_id": 91, "kind": "exact"}
+{"seq": 373, "prompt": "What's the most ridiculous question you've ever seen on Quora? What's the most ridiculous answer?", "group_id": 93049, "kind": "new"}
+{"seq": 374, "prompt": "How do I get rid of excessive weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 375, "prompt": "What is best computer language?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 376, "prompt": "What are the ways a dumb person can earn money online?", "group_id": 1271, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 377, "prompt": "Can you offer me any advice on how to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 378, "prompt": "What is a good first programming language to learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 379, "prompt": "Is the death penalty cruel and unusual punishment?", "group_id": 18633, "kind": "new"}
+{"seq": 380, "prompt": "What is the best joke you have ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 381, "prompt": "How can I find my forgotten gmail account that I still know the password and user name for?", "group_id": 57570, "kind": "new"}
+{"seq": 382, "prompt": "What is the most ridiculous question you've been asked to answer on Quora?", "group_id": 303289, "kind": "near_miss", "ref_prompt": "What's the most ridiculous question you've ever seen on Quora? What's the most ridiculous answer?", "ref_group_id": 93049}
+{"seq": 383, "prompt": "Why are clear, correct and legitimate questions marked as needing improvement?", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 384, "prompt": "How long does it take for meth to not show in a UA if smoked?", "group_id": 1745, "kind": "exact"}
+{"seq": 385, "prompt": "What is the most important question of your life?", "group_id": 33816, "kind": "new"}
+{"seq": 386, "prompt": "Who view my instagram video?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 387, "prompt": "What is the easiest way to earn money from online?", "group_id": 179, "kind": "exact"}
+{"seq": 388, "prompt": "What programming language I should learn first?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 389, "prompt": "What is the best programming language I should start learning?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 390, "prompt": "How do I earn 5 dollars a day online?", "group_id": 38046, "kind": "near_miss", "ref_prompt": "Which are some options for making money online?", "ref_group_id": 309453}
+{"seq": 391, "prompt": "What is the difference between liking and loving?", "group_id": 53167, "kind": "new"}
+{"seq": 392, "prompt": "What are the funniest jokes / stories you ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 393, "prompt": "Do You think can Urjit Patel perform better than Raghuram Rajan?", "group_id": 19837, "kind": "new"}
+{"seq": 394, "prompt": "Can I make money online?", "group_id": 179, "kind": "exact"}
+{"seq": 395, "prompt": "Can meth be detected in urine after nine days?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 396, "prompt": "What is the QuickBooks Support Phone Number in Los angeles?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 397, "prompt": "How long does it take for meth to not show in a UA if smoked?", "group_id": 1745, "kind": "exact"}
+{"seq": 398, "prompt": "How can I make a dollar a day online?", "group_id": 281762, "kind": "near_miss", "ref_prompt": "How do I earn 5 dollars a day online?", "ref_group_id": 38046}
+{"seq": 399, "prompt": "Should India take some aggressive step against Pakistan now?", "group_id": 3077, "kind": "paraphrase"}
+{"seq": 400, "prompt": "Had Bernie Sanders been nominated, how would the election have gone?", "group_id": 2704, "kind": "new"}
+{"seq": 401, "prompt": "How do I contact a hacker?", "group_id": 293, "kind": "new"}
+{"seq": 402, "prompt": "What are the legitimate ways to earn money online?", "group_id": 2263, "kind": "near_miss", "ref_prompt": "What are the ways a dumb person can earn money online?", "ref_group_id": 1271}
+{"seq": 403, "prompt": "How do I apply for a PAN card?", "group_id": 1716, "kind": "paraphrase"}
+{"seq": 404, "prompt": "How do I reduce my weight?", "group_id": 91, "kind": "exact"}
+{"seq": 405, "prompt": "What is Quickbooks tech support number in Arizona?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 406, "prompt": "I smoked meth today; will it show up for a UA for my parole in six days' time?", "group_id": 1745, "kind": "exact"}
+{"seq": 407, "prompt": "Can anybody give me any advice on losing weight safely?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 408, "prompt": "What is the use of Java interfaces?", "group_id": 4753, "kind": "new"}
+{"seq": 409, "prompt": "How helpful is QuickBooks' auto data recovery support phone number to recover your corrupted data files?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 410, "prompt": "What are the ways for a dumb person to earn money online?", "group_id": 1271, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 411, "prompt": "What is the best programming language to learn(in your opinion)?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 412, "prompt": "What is your absolute most favorite book of all time and why? Any suggestions?", "group_id": 2205, "kind": "exact"}
+{"seq": 413, "prompt": "What is the impact of Black money on the Indian economy?", "group_id": 162, "kind": "new"}
+{"seq": 414, "prompt": "How do I improve my writing? And can someone please critique me on what I’ve written on Quora so far?", "group_id": 110600, "kind": "new"}
+{"seq": 415, "prompt": "How do I really make money online?", "group_id": 179, "kind": "near_miss", "ref_prompt": "How can I make money online for free?", "ref_group_id": 1255}
+{"seq": 416, "prompt": "How should I loose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 417, "prompt": "I've never smoked meth until Saturday at 2am. I have a drug test urine iCup test on Thursday. Will I test negative on a drug screen?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 418, "prompt": "What is the best programming language I should start learning?", "group_id": 1395, "kind": "exact"}
+{"seq": 419, "prompt": "What programming language shoud I learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 420, "prompt": "How do I get a question posted?", "group_id": 130, "kind": "new"}
+{"seq": 421, "prompt": "Why can't I make friends?", "group_id": 185335, "kind": "new"}
+{"seq": 422, "prompt": "Why can't I see views on my Instagram videos?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 423, "prompt": "How do lose weight with healthy way?", "group_id": 91, "kind": "exact"}
+{"seq": 424, "prompt": "How can I delete my Facebook id?", "group_id": 19954, "kind": "paraphrase"}
+{"seq": 425, "prompt": "What are some secrets girls rarely share with any boy?", "group_id": 1547, "kind": "new"}
+{"seq": 426, "prompt": "What are some genuine ways to earn money online?", "group_id": 2263, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 427, "prompt": "How has the real estate industry been affected in India by the ban of 500/1000 notes?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 428, "prompt": "What are the ways an idiot earn money online?", "group_id": 228690, "kind": "near_miss", "ref_prompt": "What are the ways a dumb person can earn money online?", "ref_group_id": 1271}
+{"seq": 429, "prompt": "What do developers think about the new MacBook Pro?", "group_id": 1603, "kind": "new"}
+{"seq": 430, "prompt": "I am ugly and fat, how to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 431, "prompt": "What should I do to earn money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 432, "prompt": "How can I lose 12-15 pounds in 3 months?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 433, "prompt": "How long after smoking a small amount of meth is it first detected in a urine test?", "group_id": 1745, "kind": "exact"}
+{"seq": 434, "prompt": "What are best tips for weight loss?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 435, "prompt": "How would you explain Michael Jackson's skin transform to a 5 years old child?", "group_id": 123028, "kind": "new"}
+{"seq": 436, "prompt": "How do I really make money online?", "group_id": 179, "kind": "exact"}
+{"seq": 437, "prompt": "I am 14 & 1/2 years old, 5 feet 9 inches tall, & weigh 168 pounds. Am I too big for my age & how can I lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 438, "prompt": "How do I make money online in Europe?", "group_id": 66489, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 439, "prompt": "When will game of thrones end?", "group_id": 244948, "kind": "new"}
+{"seq": 440, "prompt": "What will make me lose the most fat?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 441, "prompt": "What is the best language to learn programming?", "group_id": 1395, "kind": "exact"}
+{"seq": 442, "prompt": "Is Donald Trump secretly working with Hillary Clinton? Which started off as a game against Jeb Bush?", "group_id": 6024, "kind": "paraphrase"}
+{"seq": 443, "prompt": "How do you make money online?", "group_id": 179, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money NOT online?", "ref_group_id": 187146}
+{"seq": 444, "prompt": "\"What are some sentence examples using \"\"subtle\"\"?\"", "group_id": 78071, "kind": "new"}
+{"seq": 445, "prompt": "What are the best programming languages for beginners and why?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 446, "prompt": "What is the fastest possible way to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 447, "prompt": "What is a good first programming language to learn?", "group_id": 1395, "kind": "exact"}
+{"seq": 448, "prompt": "What is one thing you caught your parents doing that you wish you had never seen?", "group_id": 74373, "kind": "new"}
+{"seq": 449, "prompt": "How true is it that cannabis can cure cancer?", "group_id": 54908, "kind": "new"}
+{"seq": 450, "prompt": "What is the best programming language one must learn to stay updated today?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 451, "prompt": "What is the best way to reduce weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 452, "prompt": "How do I get rid of acne and acne causes?", "group_id": 2006, "kind": "exact"}
+{"seq": 453, "prompt": "How can I reduce my body weight without doing workout?", "group_id": 105015, "kind": "near_miss", "ref_prompt": "How do I reduce body weight?", "ref_group_id": 91}
+{"seq": 454, "prompt": "What is the best hilarious joke you have ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 455, "prompt": "What led to Cyrus Mistry ouster from TATA GROUP?", "group_id": 1003, "kind": "new"}
+{"seq": 456, "prompt": "How do I prevent instagram from being hack?", "group_id": 341070, "kind": "near_miss", "ref_prompt": "How do I recover a hacked instagram?", "ref_group_id": 7169}
+{"seq": 457, "prompt": "What is the easiest way to loose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 458, "prompt": "How is everyone earning millions from home by just using Uber app?", "group_id": 362, "kind": "new"}
+{"seq": 459, "prompt": "Can you give me some advice on losing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 460, "prompt": "What is the QuickBooks Support Phone Number in Los angeles?", "group_id": 2693, "kind": "exact"}
+{"seq": 461, "prompt": "How can I realistically make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 462, "prompt": "What are the best books to read for psychology optional in UPSC in order to understand the concepts and get a clear understanding?", "group_id": 197125, "kind": "new"}
+{"seq": 463, "prompt": "How can I delete my fake Facebook?", "group_id": 327300, "kind": "near_miss", "ref_prompt": "How can I delete my Facebook id?", "ref_group_id": 19954}
+{"seq": 464, "prompt": "How can I lose an extreme amount of weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 465, "prompt": "I've never smoked meth until Saturday at 2am. I have a drug test urine iCup test on Thursday. Will I test negative on a drug screen?", "group_id": 1745, "kind": "exact"}
+{"seq": 466, "prompt": "What are the best romance movies?", "group_id": 288, "kind": "paraphrase"}
+{"seq": 467, "prompt": "What programming languages are best to learn?", "group_id": 1395, "kind": "exact"}
+{"seq": 468, "prompt": "What do Hillary Clinton 2016 supporters think of the fact that she opposed same-sex marriage for 96% of her adult life?", "group_id": 138788, "kind": "new"}
+{"seq": 469, "prompt": "What are the all time best jokes?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 470, "prompt": "I am willing to work hard for money but how I can make money?", "group_id": 264630, "kind": "near_miss", "ref_prompt": "Can I make money online?", "ref_group_id": 179}
+{"seq": 471, "prompt": "How do I get rid of pimples permanently?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 472, "prompt": "What are some mind-blowing Outdoor gadgets and tools?", "group_id": 2175, "kind": "new"}
+{"seq": 473, "prompt": "How can I lose post marriage weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 474, "prompt": "What is the funniest joke you have read or herd? Com on share with others also", "group_id": 1431, "kind": "exact"}
+{"seq": 475, "prompt": "What makes Othello a tragic hero?", "group_id": 148350, "kind": "new"}
+{"seq": 476, "prompt": "What is the lead reason to the rise and fall of Cyrus Mistry?", "group_id": 1003, "kind": "paraphrase"}
+{"seq": 477, "prompt": "I've been trying to create my own blog on Quora, what is a URL and how do I use it? What should I put in the URL? What are examples of URLs so I can get an understanding?", "group_id": 18500, "kind": "near_miss", "ref_prompt": "How do I improve my writing? And can someone please critique me on what I’ve written on Quora so far?", "ref_group_id": 110600}
+{"seq": 478, "prompt": "What are some permanent ways of getting rid of acne?", "group_id": 2006, "kind": "exact"}
+{"seq": 479, "prompt": "How do I actually go about losing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 480, "prompt": "Do you think Mike Pence would be a better Republican presidential candidate than Donald Trump?", "group_id": 44213, "kind": "new"}
+{"seq": 481, "prompt": "Can I earn money online by myself?", "group_id": 97004, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 482, "prompt": "In what order should I learn programming languages?", "group_id": 1395, "kind": "exact"}
+{"seq": 483, "prompt": "How can I loose weight for wedding?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 484, "prompt": "How do you earn money from internet?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 485, "prompt": "How can I start making money by starting a blog?", "group_id": 3707, "kind": "new"}
+{"seq": 486, "prompt": "How can I lose weight effectively?", "group_id": 91, "kind": "exact"}
+{"seq": 487, "prompt": "Who created the emojis and when where they created?", "group_id": 112896, "kind": "new"}
+{"seq": 488, "prompt": "If I smoked meth for a month how long for a UA to show clean?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 489, "prompt": "What is your opinion of the first 2016 presidential debate?", "group_id": 4368, "kind": "new"}
+{"seq": 490, "prompt": "Why are my Quora answers getting collapsed?", "group_id": 3820, "kind": "paraphrase"}
+{"seq": 491, "prompt": "How do I make money online without any investment?", "group_id": 326131, "kind": "near_miss", "ref_prompt": "How do I make money without using internet and without any investment?", "ref_group_id": 102354}
+{"seq": 492, "prompt": "How can I loss 50 pounds of body weight in a healthy way and fast?", "group_id": 91, "kind": "exact"}
+{"seq": 493, "prompt": "Should people over 99 not be allowed to vote?", "group_id": 9129, "kind": "new"}
+{"seq": 494, "prompt": "How can I earn money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 495, "prompt": "How can I start learning and doing programming again?", "group_id": 15022, "kind": "near_miss", "ref_prompt": "How do I start learning and practicing programming?", "ref_group_id": 2371}
+{"seq": 496, "prompt": "What programming languages should be learned to become best programmer?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 497, "prompt": "Why does Quora mark most of the questions as needing improvement?", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 498, "prompt": "I've never smoked meth until Saturday at 2am. I have a drug test urine iCup test on Thursday. Will I test negative on a drug screen?", "group_id": 1745, "kind": "exact"}
+{"seq": 499, "prompt": "What is the best programming/coding language to learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 500, "prompt": "Why is the US buying more tanks instead of fixing and refurbishing old ones?", "group_id": 415681, "kind": "new"}
+{"seq": 501, "prompt": "Why do my questions need improvement when they're in perfect English?", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 502, "prompt": "Which is the creepiest photo ever?", "group_id": 124114, "kind": "new"}
+{"seq": 503, "prompt": "How can I earn money online from home only?", "group_id": 179, "kind": "exact"}
+{"seq": 504, "prompt": "Can anyone earn money through internet?", "group_id": 183920, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 505, "prompt": "How would Jon react if he knew if he is the heir to the Iron Throne?", "group_id": 124586, "kind": "new"}
+{"seq": 506, "prompt": "If war happens between india and pakistan, how will it effect common man economically?", "group_id": 7646, "kind": "paraphrase"}
+{"seq": 507, "prompt": "What are the best ways to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 508, "prompt": "Do aerobics really help when losing weight?", "group_id": 205715, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 509, "prompt": "How is evidence-based medicine failing and does it differ from conventional medicine?", "group_id": 68711, "kind": "new"}
+{"seq": 510, "prompt": "Why do my questions need improvement when they're in perfect English?", "group_id": 5589, "kind": "exact"}
+{"seq": 511, "prompt": "Is there any treatment for acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 512, "prompt": "How can I cure my hormonal acne?", "group_id": 2006, "kind": "exact"}
+{"seq": 513, "prompt": "Why does Quora keeps marking my questions as “Needs improvement”?", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 514, "prompt": "Is there a way to see deleted Instagram photos?", "group_id": 7179, "kind": "new"}
+{"seq": 515, "prompt": "How can I effectvely loss 20 kgs of excess weight from my body?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 516, "prompt": "What would be the best programming language to DIY learn today?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 517, "prompt": "What countries like the Philippines?", "group_id": 229426, "kind": "new"}
+{"seq": 518, "prompt": "How do I earn money in an easy way?", "group_id": 35061, "kind": "near_miss", "ref_prompt": "What's the easiest way to make money online?", "ref_group_id": 179}
+{"seq": 519, "prompt": "Who won the first presidential debate September 2016?", "group_id": 17854, "kind": "exact"}
+{"seq": 520, "prompt": "What stops india to declare a war against Pakistan?", "group_id": 3077, "kind": "paraphrase"}
+{"seq": 521, "prompt": "What is the best way to get rid of acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 522, "prompt": "How do I fix my cracked iPad screen?", "group_id": 41581, "kind": "new"}
+{"seq": 523, "prompt": "What is a good diet to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 524, "prompt": "How do I lose weight in a month?", "group_id": 14380, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 525, "prompt": "What's your very earliest childhood memory and why has it stuck with you all this time?", "group_id": 45440, "kind": "new"}
+{"seq": 526, "prompt": "What is the QuickBooks Hosting Support Number?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 527, "prompt": "Is Donald Trump secretly working with Hillary Clinton? Which started off as a game against Jeb Bush?", "group_id": 6024, "kind": "exact"}
+{"seq": 528, "prompt": "I'm 5'2, 105 pounds, 19, and a female. I run 20 - 30 miles a week. When can I expect to lose body fat?", "group_id": 170432, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 529, "prompt": "What are the benefits of issuing rs. 2000 note in India?", "group_id": 39153, "kind": "paraphrase"}
+{"seq": 530, "prompt": "How do I lose 20-30 kg?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 531, "prompt": "Who is currently the richest person in the world?", "group_id": 13177, "kind": "new"}
+{"seq": 532, "prompt": "What is the best programming language one must learn to stay updated today?", "group_id": 1395, "kind": "exact"}
+{"seq": 533, "prompt": "Which of the following is best, Linux Mint 17.3 or Ubuntu Gnome 3.2?", "group_id": 314, "kind": "new"}
+{"seq": 534, "prompt": "How can we earn money online without investment?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 535, "prompt": "What is best way to make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 536, "prompt": "How do you earn money from internet?", "group_id": 179, "kind": "exact"}
+{"seq": 537, "prompt": "How do I lose 38 pounds in a year?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 538, "prompt": "What is the Dr. Nowazardan pre-op diet?", "group_id": 4384, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 539, "prompt": "What are some easy ways to make done extra money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 540, "prompt": "How much will it cost me if I increase 4GB RAM to 8GB RAM?", "group_id": 41709, "kind": "new"}
+{"seq": 541, "prompt": "How QuickBooks Proavisor Tech support Phone Number is Prominent for getting Solutions?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 542, "prompt": "Which gaming console should I buy: PS4 or Xbox One?", "group_id": 4979, "kind": "new"}
+{"seq": 543, "prompt": "What are easy ways to transfer money online?", "group_id": 365026, "kind": "near_miss", "ref_prompt": "What are some easy ways to make done extra money online?", "ref_group_id": 179}
+{"seq": 544, "prompt": "How do you earn money from internet?", "group_id": 179, "kind": "exact"}
+{"seq": 545, "prompt": "How do I earn more money through internet/online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 546, "prompt": "How and why did the Cold War start?", "group_id": 86793, "kind": "new"}
+{"seq": 547, "prompt": "Where should I start learning to program?", "group_id": 2371, "kind": "paraphrase"}
+{"seq": 548, "prompt": "How can I start making money using internet?", "group_id": 179, "kind": "exact"}
+{"seq": 549, "prompt": "How will be the banning of 500 and 1000 rupees notes will have impact on real estate and Construction industry in India?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 550, "prompt": "How many seconds of video can I upload to Instagram?", "group_id": 86494, "kind": "near_miss", "ref_prompt": "Is there a way to see deleted Instagram photos?", "ref_group_id": 7179}
+{"seq": 551, "prompt": "What is the Sahara, and how do the average temperatures there compare to the ones in the Chihuahuan Desert?", "group_id": 89, "kind": "new"}
+{"seq": 552, "prompt": "Why are so many questions about president elect Trump getting flagged as needing improvement when many are clear and concise?", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 553, "prompt": "What is the most important question of your life?", "group_id": 33816, "kind": "exact"}
+{"seq": 554, "prompt": "Which is the best QuickBooks Tech Support Number in North Dakota?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 555, "prompt": "How can I loose 10 pounds in 60 days?", "group_id": 12916, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 556, "prompt": "What are some ways to lose weight fast?", "group_id": 91, "kind": "exact"}
+{"seq": 557, "prompt": "What is the best tool for automation testing right now (in terms of job requirements)?", "group_id": 430, "kind": "new"}
+{"seq": 558, "prompt": "How do people know she is the one?", "group_id": 32238, "kind": "new"}
+{"seq": 559, "prompt": "\"\"\"How do I get rid of acne and acne…?\"", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 560, "prompt": "How would you learn a new programming language?", "group_id": 15022, "kind": "paraphrase"}
+{"seq": 561, "prompt": "Can I drink alcohol while taking ibuprofen?", "group_id": 3752, "kind": "new"}
+{"seq": 562, "prompt": "If you were given a billion dollars and asked to spend it in one day how would you spend it?", "group_id": 14667, "kind": "paraphrase"}
+{"seq": 563, "prompt": "What is a good first programming language?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 564, "prompt": "How do I loose 5 kg weight in a period of one month? Currently I am 70kg with 5'5", "group_id": 45179, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 565, "prompt": "How do I lose 20-30 kg?", "group_id": 91, "kind": "exact"}
+{"seq": 566, "prompt": "How do I hire a hacker?", "group_id": 293, "kind": "paraphrase"}
+{"seq": 567, "prompt": "Who are the top 10 business astrologers in India?", "group_id": 157328, "kind": "new"}
+{"seq": 568, "prompt": "What are the easiest ways to make good money using the Internet?", "group_id": 179, "kind": "exact"}
+{"seq": 569, "prompt": "\"I am male age 21, 5'7\"\" I weigh 180 lbs what is a good meal plan (breakfast, lunch, dinner) and foods I can eat to at least reach 160 lbs?\"", "group_id": 241399, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 570, "prompt": "How do I lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 571, "prompt": "Is sex addiction a reality?", "group_id": 29899, "kind": "new"}
+{"seq": 572, "prompt": "How do I contact a hacker?", "group_id": 293, "kind": "exact"}
+{"seq": 573, "prompt": "How can I earn money easily online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 574, "prompt": "How should I study in first year of MBBS?", "group_id": 2442, "kind": "new"}
+{"seq": 575, "prompt": "What do you think of the new MacBook Pro that was released late 2016? Is it worth buying?", "group_id": 1603, "kind": "paraphrase"}
+{"seq": 576, "prompt": "What is a good diet for losing weight?", "group_id": 125538, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 577, "prompt": "How do I suck it up and lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 578, "prompt": "How do I earn money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 579, "prompt": "What is the funniest joke you've ever heard or read?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 580, "prompt": "How is an iPhone better than a normal Android phone?", "group_id": 22822, "kind": "new"}
+{"seq": 581, "prompt": "What is the most easiest way to lose weight?", "group_id": 64319, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 582, "prompt": "What's your favorite Harry Potter series?", "group_id": 54367, "kind": "new"}
+{"seq": 583, "prompt": "What are your top 10 favorite reads?", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 584, "prompt": "\"I am 29 years old with a height of 5' 09\"\" and weight 92 kg. How to reduce my weight?\"", "group_id": 91, "kind": "paraphrase"}
+{"seq": 585, "prompt": "How do lose weight with healthy way?", "group_id": 91, "kind": "exact"}
+{"seq": 586, "prompt": "Does masturbation affect bodybuilding or muscle growth?", "group_id": 57760, "kind": "new"}
+{"seq": 587, "prompt": "Who won the first presidential debate September 2016?", "group_id": 17854, "kind": "exact"}
+{"seq": 588, "prompt": "What's the best programming language to learn in 2016?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 589, "prompt": "What are some ways to become a good teacher?", "group_id": 11984, "kind": "new"}
+{"seq": 590, "prompt": "What are the meal plans for the Dr.Moreno's 17 day diet?", "group_id": 208920, "kind": "near_miss", "ref_prompt": "What is the Dr. Nowazardan pre-op diet?", "ref_group_id": 4384}
+{"seq": 591, "prompt": "How do you make easy money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 592, "prompt": "How long after smoking a small amount of meth is it first detected in a urine test?", "group_id": 1745, "kind": "exact"}
+{"seq": 593, "prompt": "What would you do if you were as wealthy as Bill Gates?", "group_id": 98676, "kind": "new"}
+{"seq": 594, "prompt": "What is the easiest way to earn money using internet?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 595, "prompt": "Can you see who views your videos in Instagram?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 596, "prompt": "How can I see who views my Instagram video?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 597, "prompt": "How do I fill pan card application online?", "group_id": 127244, "kind": "near_miss", "ref_prompt": "How do I apply for a PAN card?", "ref_group_id": 1716}
+{"seq": 598, "prompt": "If I smoked meth for a month how long for a UA to show clean?", "group_id": 1745, "kind": "exact"}
+{"seq": 599, "prompt": "Can I deactivate my Quora account?", "group_id": 59573, "kind": "new"}
+{"seq": 600, "prompt": "What are the effects of demonitization of 500 and 1000 rupees notes on real estate sector?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 601, "prompt": "Is it true that the Rothschilds funded ISIS?", "group_id": 63582, "kind": "new"}
+{"seq": 602, "prompt": "How do I delete an Instagram account if I don't know the email or password?", "group_id": 29666, "kind": "exact"}
+{"seq": 603, "prompt": "How do you know she is the one? The one whom you should marry.", "group_id": 32238, "kind": "paraphrase"}
+{"seq": 604, "prompt": "What do you think about the first presidential debate between Hillary and Trump?", "group_id": 4368, "kind": "paraphrase"}
+{"seq": 605, "prompt": "What is it like for a landlord to evict a tenant?", "group_id": 314266, "kind": "new"}
+{"seq": 606, "prompt": "How can I lose 4kg weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 607, "prompt": "What is Dr. Now's post operation diet?", "group_id": 347658, "kind": "near_miss", "ref_prompt": "What is the Dr. Nowazardan pre-op diet?", "ref_group_id": 4384}
+{"seq": 608, "prompt": "What's the funniest highbrow joke you've ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 609, "prompt": "What makes a number prime or composite?", "group_id": 372574, "kind": "new"}
+{"seq": 610, "prompt": "What diet to follow in Navratri to lose weight and belly fat?", "group_id": 46705, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 611, "prompt": "What are the best ways to earn money from home?", "group_id": 179, "kind": "exact"}
+{"seq": 612, "prompt": "Why was cyrus mistry removed?", "group_id": 1003, "kind": "paraphrase"}
+{"seq": 613, "prompt": "What's the best plan to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 614, "prompt": "Which one is the best romantic movie?", "group_id": 288, "kind": "exact"}
+{"seq": 615, "prompt": "Could Donald Trump be President?", "group_id": 635, "kind": "new"}
+{"seq": 616, "prompt": "Is there any easy way to make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 617, "prompt": "How do you see a saved Wi-Fi password on Android without root privileges?", "group_id": 18487, "kind": "near_miss", "ref_prompt": "How do I can connect to a WiFi hot spot without knowing its password?", "ref_group_id": 168044}
+{"seq": 618, "prompt": "How can I lose weight loss?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 619, "prompt": "What are some mind blowing gadgets that exist in 2016 that most people don't know about?", "group_id": 10054, "kind": "new"}
+{"seq": 620, "prompt": "I've never smoked meth until Saturday at 2am. I have a drug test urine iCup test on Thursday. Will I test negative on a drug screen?", "group_id": 1745, "kind": "exact"}
+{"seq": 621, "prompt": "What is the best guide to lose unwanted pounds?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 622, "prompt": "How do you find out if someone is active on dating websites?", "group_id": 24176, "kind": "exact"}
+{"seq": 623, "prompt": "Why is the literacy rate very important?", "group_id": 77875, "kind": "new"}
+{"seq": 624, "prompt": "What is the best diet for fat loss?", "group_id": 89677, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 625, "prompt": "How can I ask questions over here?", "group_id": 130, "kind": "paraphrase"}
+{"seq": 626, "prompt": "What are some of the best jokes ever told?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 627, "prompt": "Why are so many questions about president elect Trump getting flagged as needing improvement when many are clear and concise?", "group_id": 5589, "kind": "exact"}
+{"seq": 628, "prompt": "What are the similarities between former president apj abdul kalam and swami vivekananda?", "group_id": 213591, "kind": "new"}
+{"seq": 629, "prompt": "Is Donald Trump a closet Libertarian or Democrat?", "group_id": 6024, "kind": "paraphrase"}
+{"seq": 630, "prompt": "How do I start a business in a developing country?", "group_id": 30910, "kind": "new"}
+{"seq": 631, "prompt": "What ought to be my diet being a student in pre-medical coaching at Kota?(See details, please)", "group_id": 374111, "kind": "near_miss", "ref_prompt": "What is the Dr. Nowazardan pre-op diet?", "ref_group_id": 4384}
+{"seq": 632, "prompt": "What is the best programming language for learning programming from scratch?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 633, "prompt": "Who is currently the richest person in the world?", "group_id": 13177, "kind": "exact"}
+{"seq": 634, "prompt": "What is your favorite book of al time?", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 635, "prompt": "How do I improve my german grammar?", "group_id": 5240, "kind": "new"}
+{"seq": 636, "prompt": "How do you make easy money online?", "group_id": 179, "kind": "exact"}
+{"seq": 637, "prompt": "Is 112 a prime or a composite number?", "group_id": 22101, "kind": "near_miss", "ref_prompt": "What makes a number prime or composite?", "ref_group_id": 372574}
+{"seq": 638, "prompt": "How do I see who viewed any video on instagram?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 639, "prompt": "How can I clear my acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 640, "prompt": "What is the difference between the U.S. Army Rangers and the U.S. Army Special Forces (Green Berets)?", "group_id": 118908, "kind": "new"}
+{"seq": 641, "prompt": "Should people over 88 not be allowed to vote?", "group_id": 9129, "kind": "paraphrase"}
+{"seq": 642, "prompt": "What makes a good business voicemail greeting?", "group_id": 249367, "kind": "new"}
+{"seq": 643, "prompt": "How can I create a calorie deficit in diet and bring down body fat percentage?", "group_id": 126947, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 644, "prompt": "How do you delete an instagram account when you don't remember the password or username?", "group_id": 29666, "kind": "paraphrase"}
+{"seq": 645, "prompt": "Which book is your favorite?", "group_id": 2205, "kind": "exact"}
+{"seq": 646, "prompt": "In 1945, did Adolf Hitler commit suicide or did he fake his own death?", "group_id": 124638, "kind": "new"}
+{"seq": 647, "prompt": "What is the Sahara, and how do the average temperatures there compare to the ones in the Colorado Plateau?", "group_id": 89, "kind": "paraphrase"}
+{"seq": 648, "prompt": "How do I upload videos edited in iMovie on iOS to Instagram without losing the HD quality?", "group_id": 95912, "kind": "near_miss", "ref_prompt": "How many seconds of video can I upload to Instagram?", "ref_group_id": 86494}
+{"seq": 649, "prompt": "What should I do to make money online in India?", "group_id": 179, "kind": "exact"}
+{"seq": 650, "prompt": "Where can I watch Fairy Tail episodes English dubbed online?", "group_id": 168074, "kind": "new"}
+{"seq": 651, "prompt": "What are some of the best romantic movies in English?", "group_id": 288, "kind": "paraphrase"}
+{"seq": 652, "prompt": "Would Bernie Sanders have defeated Donald Trump?", "group_id": 2704, "kind": "paraphrase"}
+{"seq": 653, "prompt": "How do I hire an ethical hacker?", "group_id": 293, "kind": "paraphrase"}
+{"seq": 654, "prompt": "Is there a country that has never been in a war?", "group_id": 137903, "kind": "new"}
+{"seq": 655, "prompt": "What are the ways of losing weight?", "group_id": 91, "kind": "exact"}
+{"seq": 656, "prompt": "How do I lose weight without quitting?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 657, "prompt": "Why do so few Western retailers accept UnionPay?", "group_id": 95881, "kind": "new"}
+{"seq": 658, "prompt": "How can I ask questions over here?", "group_id": 130, "kind": "exact"}
+{"seq": 659, "prompt": "What are the best ways to lose weight during school time?", "group_id": 81273, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 660, "prompt": "What should I do to reduce weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 661, "prompt": "Is it safe to lose 70 pounds in 6 months and how?", "group_id": 176287, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 662, "prompt": "Where do I find a simple to understand solution on how to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 663, "prompt": "What can I do to loose 20-30kg?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 664, "prompt": "In the US, is there legal insurance similar to medical insurance, and if not, should there be?", "group_id": 209103, "kind": "new"}
+{"seq": 665, "prompt": "How can we earn money online without investment?", "group_id": 179, "kind": "exact"}
+{"seq": 666, "prompt": "What are ways I can make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 667, "prompt": "Where can I find a best five star hotel in Bhopal?", "group_id": 24142, "kind": "new"}
+{"seq": 668, "prompt": "What's the best programming language to learn in 2016?", "group_id": 1395, "kind": "exact"}
+{"seq": 669, "prompt": "What are the best programming languages to learn today?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 670, "prompt": "Which is best escort agency in Bangalore?", "group_id": 7581, "kind": "new"}
+{"seq": 671, "prompt": "What are the easiest ways to earn money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 672, "prompt": "What is the best programming language I should learn as a beginner?", "group_id": 9364, "kind": "near_miss", "ref_prompt": "What are the best programming languages to learn today?", "ref_group_id": 1395}
+{"seq": 673, "prompt": "How would you learn a new programming language?", "group_id": 15022, "kind": "exact"}
+{"seq": 674, "prompt": "[Spoilers]What do you think about Harry Potter and the Cursed Child?", "group_id": 3952, "kind": "new"}
+{"seq": 675, "prompt": "How do I burn fat?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 676, "prompt": "What are the best things to do when working on losing weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 677, "prompt": "How do I lose five pounds in three weeks?", "group_id": 21200, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 678, "prompt": "What is the best way to be in a calorie deficit and lose weight successfully?", "group_id": 91, "kind": "exact"}
+{"seq": 679, "prompt": "Why can't I find my bookmarked answers on Quora?", "group_id": 29207, "kind": "new"}
+{"seq": 680, "prompt": "How do I get rid of face pimples?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 681, "prompt": "Can meth be out of your system in 48 hours?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 682, "prompt": "Do You know how to stop a cat from spraying in the house?", "group_id": 55519, "kind": "new"}
+{"seq": 683, "prompt": "What is your favourite book and why?", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 684, "prompt": "How do I lose weight in 1 months?", "group_id": 14380, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 685, "prompt": "Is Donald Trump a closet Libertarian or Democrat?", "group_id": 6024, "kind": "exact"}
+{"seq": 686, "prompt": "Which is your favorite book?", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 687, "prompt": "How do I find the love of my life?", "group_id": 98275, "kind": "new"}
+{"seq": 688, "prompt": "How should one change their diet to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 689, "prompt": "How can I burn fat without cardio?", "group_id": 353614, "kind": "near_miss", "ref_prompt": "How do I burn fat?", "ref_group_id": 91}
+{"seq": 690, "prompt": "Where can I find a hacker?", "group_id": 293, "kind": "paraphrase"}
+{"seq": 691, "prompt": "How does one earn money online without an investment from home?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 692, "prompt": "How do dry cleaners iron clothes?", "group_id": 20941, "kind": "new"}
+{"seq": 693, "prompt": "Is Donald Trump really a closet liberal?", "group_id": 6024, "kind": "paraphrase"}
+{"seq": 694, "prompt": "Which of the following is best, Linux Mint 17.3 or Ubuntu Gnome 3.2?", "group_id": 314, "kind": "exact"}
+{"seq": 695, "prompt": "How do you cheer up a depressed person?", "group_id": 95606, "kind": "new"}
+{"seq": 696, "prompt": "How can I ask questions over here?", "group_id": 130, "kind": "exact"}
+{"seq": 697, "prompt": "I am trying to loose weight. Right now my weight is 70 kg and my height is 5'. How much weight can I loose withing a month and How?", "group_id": 67888, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 698, "prompt": "What are the various ways through which one can earn money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 699, "prompt": "I am 46 years old with a height of 184 cm. I weigh 110 kgs. What is the genuine method for weight reduction? What medicine can I take?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 700, "prompt": "What are some gadgets that have change the camping world?", "group_id": 1261, "kind": "new"}
+{"seq": 701, "prompt": "As a research scholar I feel too boring at college.What shall I do?", "group_id": 288879, "kind": "new"}
+{"seq": 702, "prompt": "Why do I not lose weight when I throw up?", "group_id": 50230, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 703, "prompt": "What is the best programming language for a beginner?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 704, "prompt": "What is a way to make money online?", "group_id": 179, "kind": "exact"}
+{"seq": 705, "prompt": "What are Pi bonds and how are they formed?", "group_id": 204436, "kind": "new"}
+{"seq": 706, "prompt": "What is the best computer programming language to learn first?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 707, "prompt": "What is the best joke ever heard?", "group_id": 1431, "kind": "exact"}
+{"seq": 708, "prompt": "When u smoke crystal meth how long will it be to be able to pass a urine drug test?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 709, "prompt": "Will I be able to recover a saved Wifi password on my Android phone (Sony Xperia z3 - Android 5.0.2) without rooting it?", "group_id": 427420, "kind": "near_miss", "ref_prompt": "How do you see a saved Wi-Fi password on Android without root privileges?", "ref_group_id": 18487}
+{"seq": 710, "prompt": "How so I ask questions on Quora?", "group_id": 130, "kind": "paraphrase"}
+{"seq": 711, "prompt": "What is the best city/town/state where an Computer Engineer can earn good salary and have a big backyards and stuff?", "group_id": 414068, "kind": "new"}
+{"seq": 712, "prompt": "\"Why is my question flagged as \"\"Needing Improvement?\"\"\"", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 713, "prompt": "How will the decision of scrapping INR 500 and INR 1000 notes affect real estate prices?", "group_id": 1519, "kind": "exact"}
+{"seq": 714, "prompt": "How can I get rid of acne and scars?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 715, "prompt": "Is it possible that creatures more intelligent than humans exist under water but haven't been discovered by us yet?", "group_id": 55295, "kind": "new"}
+{"seq": 716, "prompt": "What was your least favorite book in the Harry Potter series?", "group_id": 316173, "kind": "near_miss", "ref_prompt": "What's your favorite Harry Potter series?", "ref_group_id": 54367}
+{"seq": 717, "prompt": "How do I treat acne spots?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 718, "prompt": "What is the best place in India to visit?", "group_id": 27640, "kind": "new"}
+{"seq": 719, "prompt": "What products should I use to get rid of acne quickly?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 720, "prompt": "What is the best guide to lose unwanted pounds?", "group_id": 91, "kind": "exact"}
+{"seq": 721, "prompt": "How can I see who viewed my instagram?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 722, "prompt": "How do I repair a headphone which produces sound only on one side?", "group_id": 161235, "kind": "new"}
+{"seq": 723, "prompt": "How can I get rid of pimples all over my face?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 724, "prompt": "What can I do to lose 20 pounds?", "group_id": 91, "kind": "exact"}
+{"seq": 725, "prompt": "What are some of your favourite books and why?", "group_id": 290984, "kind": "near_miss", "ref_prompt": "What is your favourite book and why?", "ref_group_id": 2205}
+{"seq": 726, "prompt": "Where should I spend my life, a big city or a small one?", "group_id": 369475, "kind": "new"}
+{"seq": 727, "prompt": "What will the real estate look like now after the 500 and 1000 scraping?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 728, "prompt": "How do I lose my weight from 58 to 50 kgs?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 729, "prompt": "How do I loose 10 kgs in 3 months with diet and exercise?", "group_id": 86995, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 730, "prompt": "What is your favourite book and why?", "group_id": 2205, "kind": "exact"}
+{"seq": 731, "prompt": "Why do people like Seinfeld so much?", "group_id": 36438, "kind": "new"}
+{"seq": 732, "prompt": "Can somebody just tell me what to eat hour by hour to lose weight? I want to lose 30 pounds.", "group_id": 91, "kind": "paraphrase"}
+{"seq": 733, "prompt": "How could I make money online?", "group_id": 179, "kind": "exact"}
+{"seq": 734, "prompt": "Can you visibly see when belly fat starts to break down from exercise?", "group_id": 76761, "kind": "new"}
+{"seq": 735, "prompt": "How will the ban on 500 and 1000 rupee notes effect land/house rates?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 736, "prompt": "What app allows you to listen to music without WiFi or Internet?", "group_id": 20625, "kind": "near_miss", "ref_prompt": "How do you see a saved Wi-Fi password on Android without root privileges?", "ref_group_id": 18487}
+{"seq": 737, "prompt": "How do I change a number on my Yahoo account if I don't have the password?", "group_id": 12692, "kind": "new"}
+{"seq": 738, "prompt": "How long can meth be detected through a urine drug screen?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 739, "prompt": "What is your review of Linux Mint?", "group_id": 314, "kind": "paraphrase"}
+{"seq": 740, "prompt": "How can I earn money online, seriously?", "group_id": 179, "kind": "exact"}
+{"seq": 741, "prompt": "How can I avoid falling in love with a girl?", "group_id": 398952, "kind": "new"}
+{"seq": 742, "prompt": "How long does meth say in your urine?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 743, "prompt": "Which is the Leading SEO ‪Company‬ in ‪Delhi‬?", "group_id": 1534, "kind": "exact"}
+{"seq": 744, "prompt": "How can I start programming from zero level?", "group_id": 2371, "kind": "paraphrase"}
+{"seq": 745, "prompt": "What are the most important and powerful questions in your life experience with which you have ever coped? Which question changed your life most?", "group_id": 259096, "kind": "near_miss", "ref_prompt": "What is the most important question of your life?", "ref_group_id": 33816}
+{"seq": 746, "prompt": "How do I prepare for CAT 2017 from August 2016?", "group_id": 8538, "kind": "new"}
+{"seq": 747, "prompt": "How can I get rid of pimples all over my face?", "group_id": 2006, "kind": "exact"}
+{"seq": 748, "prompt": "What will be the best thing to loose weight? I have thyroid due to which I have severe backaches, and I am not able to workout more.", "group_id": 91, "kind": "paraphrase"}
+{"seq": 749, "prompt": "What is the password of the student Wi-Fi at CBIT?", "group_id": 405715, "kind": "near_miss", "ref_prompt": "How do you see a saved Wi-Fi password on Android without root privileges?", "ref_group_id": 18487}
+{"seq": 750, "prompt": "I had an older woman fondle me in my shiny nylon shorts when I was 10  to the point of orgasm!  I just wonder why had I developed a fetish for them?", "group_id": 25874, "kind": "new"}
+{"seq": 751, "prompt": "What are the top programming languages to learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 752, "prompt": "How do I recover a hacked instagram?", "group_id": 7169, "kind": "exact"}
+{"seq": 753, "prompt": "How do I earn money from the Internet?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 754, "prompt": "How do you post question in Quora? I posted many but rejected.", "group_id": 130, "kind": "paraphrase"}
+{"seq": 755, "prompt": "How do you lose weight in a week?", "group_id": 195885, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 756, "prompt": "What is an event coordinator?", "group_id": 97897, "kind": "new"}
+{"seq": 757, "prompt": "What are best tips for weight loss?", "group_id": 91, "kind": "exact"}
+{"seq": 758, "prompt": "How can I get rid from my acnes?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 759, "prompt": "How can we find the wifi password on Android?", "group_id": 251735, "kind": "new"}
+{"seq": 760, "prompt": "How do I lose weight without stopping?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 761, "prompt": "How can you tell if someone is trying to get you pregnant?", "group_id": 105681, "kind": "new"}
+{"seq": 762, "prompt": "What are some easy ways to earn money Without doing any hard work?", "group_id": 1011, "kind": "exact"}
+{"seq": 763, "prompt": "Why don't laptops include SIM card slots so you can connect to the internet without WiFi?", "group_id": 34192, "kind": "near_miss", "ref_prompt": "What app allows you to listen to music without WiFi or Internet?", "ref_group_id": 20625}
+{"seq": 764, "prompt": "What's the best programmnig language for begginers?", "group_id": 9364, "kind": "paraphrase"}
+{"seq": 765, "prompt": "Which is the best joke you have ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 766, "prompt": "Why set max telecast movie Suryavanshan on every week?", "group_id": 7753, "kind": "new"}
+{"seq": 767, "prompt": "What is the best weight loss method?", "group_id": 91, "kind": "exact"}
+{"seq": 768, "prompt": "Is one a composite or prime number?", "group_id": 97250, "kind": "near_miss", "ref_prompt": "What makes a number prime or composite?", "ref_group_id": 372574}
+{"seq": 769, "prompt": "What is the QuickBooks contact number?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 770, "prompt": "How does the declaration that Rs 500 and Rs 1000 notes would not be accepted as valid transactions affect real estate in India?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 771, "prompt": "Why are you proud of being a citizen of your country? How is it an accomplishment?", "group_id": 72847, "kind": "new"}
+{"seq": 772, "prompt": "Which is the Leading SEO ‪Company‬ in ‪Delhi‬?", "group_id": 1534, "kind": "exact"}
+{"seq": 773, "prompt": "What are some of the best jokes?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 774, "prompt": "What went wrong with Cyrus Mistry as Tata Group chairman and why was he ousted?", "group_id": 1003, "kind": "paraphrase"}
+{"seq": 775, "prompt": "How can I get better grades in school?", "group_id": 2443, "kind": "new"}
+{"seq": 776, "prompt": "What's a good and easy programming language to learn?", "group_id": 1395, "kind": "paraphrase"}
+{"seq": 777, "prompt": "How can I see who views my Instagram video?", "group_id": 552, "kind": "exact"}
+{"seq": 778, "prompt": "How can I stop losing weight?", "group_id": 180398, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 779, "prompt": "Why does M.S Dhoni left captaincy for ODI and T20?", "group_id": 5523, "kind": "new"}
+{"seq": 780, "prompt": "How can I lose weight slowly and naturally?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 781, "prompt": "Who are some lesser known important historical figures of Uganda and what should people know about them?", "group_id": 63224, "kind": "new"}
+{"seq": 782, "prompt": "What are some of the best romantic movies in English?", "group_id": 288, "kind": "exact"}
+{"seq": 783, "prompt": "What is the best IOS music app without the use of Internet?", "group_id": 354634, "kind": "near_miss", "ref_prompt": "What app allows you to listen to music without WiFi or Internet?", "ref_group_id": 20625}
+{"seq": 784, "prompt": "If I smoked two good hits of meth on Saturday will I pass a urine test on Monday?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 785, "prompt": "What are some of the best new camping inventions?", "group_id": 1261, "kind": "paraphrase"}
+{"seq": 786, "prompt": "How do I lose 5 kg weight within 7 days?", "group_id": 91, "kind": "exact"}
+{"seq": 787, "prompt": "Why does Quora always mark my answer as need for improvement?", "group_id": 5589, "kind": "paraphrase"}
+{"seq": 788, "prompt": "Why do people laugh at other people when they hurt themselves?", "group_id": 15069, "kind": "new"}
+{"seq": 789, "prompt": "How can we loose weight fast?", "group_id": 215873, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 790, "prompt": "What is the oldest memory you can recall about your childhood?", "group_id": 45440, "kind": "paraphrase"}
+{"seq": 791, "prompt": "If one of my YouTube channels gets banned, will it affect my AdSense account linked with it and other channels?", "group_id": 240822, "kind": "new"}
+{"seq": 792, "prompt": "Which are the best ways to lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 793, "prompt": "How long after smoking a small amount of meth is it first detected in a urine test?", "group_id": 1745, "kind": "exact"}
+{"seq": 794, "prompt": "How do I remove pimples?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 795, "prompt": "Why do we have a belly button?", "group_id": 190030, "kind": "new"}
+{"seq": 796, "prompt": "Which is the best QuickBooks Tech Support Number?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 797, "prompt": "How do I get rid of acne naturally?", "group_id": 2006, "kind": "exact"}
+{"seq": 798, "prompt": "What is the Fenoboci Diet?", "group_id": 262261, "kind": "near_miss", "ref_prompt": "What is the Dr. Nowazardan pre-op diet?", "ref_group_id": 4384}
+{"seq": 799, "prompt": "What are the different types of acorns?", "group_id": 152608, "kind": "new"}
+{"seq": 800, "prompt": "What are the best ways to lose weight, especially around your core?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 801, "prompt": "Can WhatsApp be hacked?", "group_id": 2944, "kind": "paraphrase"}
+{"seq": 802, "prompt": "How would scrapping Rs 500 and 1000 notes affect the real estate sector?", "group_id": 1519, "kind": "exact"}
+{"seq": 803, "prompt": "What's it like meeting a celebrity on a plane?", "group_id": 285892, "kind": "new"}
+{"seq": 804, "prompt": "What will be the effect of recent demonetization of rs500 and rs 1000 notes on the real estate or property business?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 805, "prompt": "How can I lose 10 kgs in 44 days?", "group_id": 56529, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 806, "prompt": "What would be the next step by Narendra Modi to eradicate black money?", "group_id": 16358, "kind": "new"}
+{"seq": 807, "prompt": "What is the Sahara, and how do the average temperatures there compare to the ones in the Great Basin Desert?", "group_id": 89, "kind": "paraphrase"}
+{"seq": 808, "prompt": "I am ugly and fat, how to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 809, "prompt": "How can I ask my question on Quora?", "group_id": 130, "kind": "paraphrase"}
+{"seq": 810, "prompt": "What is a journal entry?", "group_id": 264566, "kind": "new"}
+{"seq": 811, "prompt": "How do I to get rid of acne scars?", "group_id": 2006, "kind": "exact"}
+{"seq": 812, "prompt": "Can I see who viewed my videos on Instagram?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 813, "prompt": "How do I read my friend's WhatsApp chat without taking his phone?", "group_id": 7048, "kind": "near_miss", "ref_prompt": "Can WhatsApp be hacked?", "ref_group_id": 2944}
+{"seq": 814, "prompt": "What is funniest joke you've ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 815, "prompt": "What are some ways that the US voting system could be improved from a theoretical perspective?", "group_id": 441266, "kind": "new"}
+{"seq": 816, "prompt": "How can I delete an old Instagram account if I don't know the password for it?", "group_id": 10349, "kind": "near_miss", "ref_prompt": "Is there a way to see deleted Instagram photos?", "ref_group_id": 7179}
+{"seq": 817, "prompt": "What are the best ways to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 818, "prompt": "How can I burn my fat?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 819, "prompt": "Why should we have a girl friend?", "group_id": 165623, "kind": "new"}
+{"seq": 820, "prompt": "How do I lose 30 pounds?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 821, "prompt": "How is TCS for fresher?", "group_id": 41332, "kind": "new"}
+{"seq": 822, "prompt": "I am a 13 year old girl, and I am overweight. I am 5 feet 5 inches tall, and weigh 120 pounds. How do I lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 823, "prompt": "Which programming languages I should learn to expertise programming?", "group_id": 112922, "kind": "near_miss", "ref_prompt": "What are the best programming languages to learn today?", "ref_group_id": 1395}
+{"seq": 824, "prompt": "What are some of the best ways of earning money by working at home?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 825, "prompt": "What is the Sahara, and how do the average temperatures there compare to the ones in the Colorado Plateau?", "group_id": 89, "kind": "exact"}
+{"seq": 826, "prompt": "How do I post here?", "group_id": 130, "kind": "paraphrase"}
+{"seq": 827, "prompt": "Why does M.S Dhoni left captaincy for ODI and T20?", "group_id": 5523, "kind": "exact"}
+{"seq": 828, "prompt": "Can anyone hack Google?", "group_id": 22080, "kind": "new"}
+{"seq": 829, "prompt": "Who all can see my photos on Instagram?", "group_id": 118011, "kind": "near_miss", "ref_prompt": "Is there a way to see deleted Instagram photos?", "ref_group_id": 7179}
+{"seq": 830, "prompt": "How can I make a question in Quora?", "group_id": 130, "kind": "paraphrase"}
+{"seq": 831, "prompt": "What do you think of Obama's decision to give away control of ICANN?", "group_id": 67919, "kind": "new"}
+{"seq": 832, "prompt": "Why does Quora always flag my questions that are well formed, fit within the ridiculous length, etc.?", "group_id": 5589, "kind": "exact"}
+{"seq": 833, "prompt": "I'm 18. How can I make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 834, "prompt": "Why MS Dhoni left captaincy though he was a successful captain?", "group_id": 5523, "kind": "paraphrase"}
+{"seq": 835, "prompt": "Why does hair turn grey as people age?", "group_id": 29259, "kind": "new"}
+{"seq": 836, "prompt": "Is Linux Mint a good alternative to Ubuntu? Are there any differences between the two?", "group_id": 314, "kind": "paraphrase"}
+{"seq": 837, "prompt": "Why does my Wi-Fi disappear from my Android Wi-Fi list?", "group_id": 414536, "kind": "near_miss", "ref_prompt": "How do you see a saved Wi-Fi password on Android without root privileges?", "ref_group_id": 18487}
+{"seq": 838, "prompt": "What's the best plan to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 839, "prompt": "How can I lose weight at age 55?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 840, "prompt": "What should I do to wake up early in the morning?", "group_id": 17070, "kind": "new"}
+{"seq": 841, "prompt": "What are the best places to visit in kurseong?", "group_id": 95050, "kind": "near_miss", "ref_prompt": "What is the best place in India to visit?", "ref_group_id": 27640}
+{"seq": 842, "prompt": "Can a blog appear in the first page of Google search Engine? If Yes, then how can I make my blog appear on 1st page? Can you explain?", "group_id": 430435, "kind": "new"}
+{"seq": 843, "prompt": "On what basis does an answer in Quora gets collapsed?", "group_id": 3820, "kind": "paraphrase"}
+{"seq": 844, "prompt": "What are the easiest ways to make good money using the Internet?", "group_id": 179, "kind": "exact"}
+{"seq": 845, "prompt": "What are some ways to cheer up a depressed person?", "group_id": 95606, "kind": "paraphrase"}
+{"seq": 846, "prompt": "Why do narrow minded bohra parents don't provide good education to their daughters but spend large amount of money on boys’ education ?", "group_id": 153543, "kind": "new"}
+{"seq": 847, "prompt": "How can you resolve the problem of accounting software tool by quickbooks technical support number?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 848, "prompt": "\"At what time is it okay to use,\"\"Good evening,\"\" as a telephone greeting?\"", "group_id": 440292, "kind": "near_miss", "ref_prompt": "What makes a good business voicemail greeting?", "ref_group_id": 249367}
+{"seq": 849, "prompt": "Which is better for programming: Ubuntu vs Mint?", "group_id": 314, "kind": "paraphrase"}
+{"seq": 850, "prompt": "How do I get my boyfriend to stop cheating?", "group_id": 179469, "kind": "new"}
+{"seq": 851, "prompt": "What are your top 10 favorite reads?", "group_id": 2205, "kind": "exact"}
+{"seq": 852, "prompt": "What is the funniest joke you ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 853, "prompt": "My personality type was changed from the Debater (ENTP) to the Campaigner (ENFP). Can someone tell me what this implies? What has changed in me?", "group_id": 218050, "kind": "new"}
+{"seq": 854, "prompt": "What are your top 10 books of all time?", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 855, "prompt": "Is it possible to hack a PC through a JPEG image?", "group_id": 148663, "kind": "near_miss", "ref_prompt": "Can WhatsApp be hacked?", "ref_group_id": 2944}
+{"seq": 856, "prompt": "Why does Quora keeps marking my questions as “Needs improvement”?", "group_id": 5589, "kind": "exact"}
+{"seq": 857, "prompt": "How do I get rid of acne and its spots?", "group_id": 2006, "kind": "exact"}
+{"seq": 858, "prompt": "How will the indian economy be affected if there is a war between India and Pakistan?", "group_id": 7646, "kind": "paraphrase"}
+{"seq": 859, "prompt": "What are some examples of adverbs?", "group_id": 101002, "kind": "new"}
+{"seq": 860, "prompt": "What is your favourite novel? And why? Hope you can answer.", "group_id": 2205, "kind": "paraphrase"}
+{"seq": 861, "prompt": "What do Turkish natives think of Indians?", "group_id": 116274, "kind": "new"}
+{"seq": 862, "prompt": "Should India go for another war with Pakistan?", "group_id": 3077, "kind": "paraphrase"}
+{"seq": 863, "prompt": "If war occurs between India and Pakistan what will be its effect on the rest of country?", "group_id": 7646, "kind": "exact"}
+{"seq": 864, "prompt": "How do I make money online through mobile?", "group_id": 254181, "kind": "near_miss", "ref_prompt": "How do you make money online?", "ref_group_id": 179}
+{"seq": 865, "prompt": "How can I earn money part time online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 866, "prompt": "What's the difference between the Republican Party and the Democratic Party (US)?", "group_id": 33287, "kind": "new"}
+{"seq": 867, "prompt": "Can the PS4 be connected to an Optimum WiFi?", "group_id": 178178, "kind": "near_miss", "ref_prompt": "What app allows you to listen to music without WiFi or Internet?", "ref_group_id": 20625}
+{"seq": 868, "prompt": "Why did humans alone evolve to become intelligent but other animals evolved only to survive? (humans have more intelligence than needed just to survive)", "group_id": 3738, "kind": "paraphrase"}
+{"seq": 869, "prompt": "Who won the first presidential debate September 2016?", "group_id": 17854, "kind": "exact"}
+{"seq": 870, "prompt": "How can I hack what's app messages using IMIE?", "group_id": 2944, "kind": "paraphrase"}
+{"seq": 871, "prompt": "Why is talking to girls in person hard?", "group_id": 245281, "kind": "new"}
+{"seq": 872, "prompt": "How can you resolve the problem of accounting software tool by quickbooks technical support number?", "group_id": 2693, "kind": "exact"}
+{"seq": 873, "prompt": "Who is the last man on Earth?", "group_id": 227512, "kind": "new"}
+{"seq": 874, "prompt": "What is the Sahara, and how do the average temperatures there compare to the ones in the Great Victoria Desert?", "group_id": 89, "kind": "paraphrase"}
+{"seq": 875, "prompt": "What is the good weight loss strategy for a 23 year old male who weighs 120 kg at 172 cm?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 876, "prompt": "How do I create a short haptic feedback in iOS without using private API?", "group_id": 140976, "kind": "near_miss", "ref_prompt": "What is the best IOS music app without the use of Internet?", "ref_group_id": 354634}
+{"seq": 877, "prompt": "What is the safe and successful weight loss program?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 878, "prompt": "What are two different stages of cell division?", "group_id": 220977, "kind": "new"}
+{"seq": 879, "prompt": "What are ways I can make money online?", "group_id": 179, "kind": "exact"}
+{"seq": 880, "prompt": "How do I post a question here?", "group_id": 130, "kind": "paraphrase"}
+{"seq": 881, "prompt": "How do I actually lose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 882, "prompt": "How do you think news of a Donald Trump presidency will affect the stock market or the economy?", "group_id": 23971, "kind": "new"}
+{"seq": 883, "prompt": "What is the QuickBooks installation support phone number?", "group_id": 2693, "kind": "exact"}
+{"seq": 884, "prompt": "What are some good tips for asking questions on Quora?", "group_id": 130, "kind": "paraphrase"}
+{"seq": 885, "prompt": "Which is the best no WiFi music app for the iPhone?", "group_id": 406502, "kind": "near_miss", "ref_prompt": "What app allows you to listen to music without WiFi or Internet?", "ref_group_id": 20625}
+{"seq": 886, "prompt": "I am 6 feet tall and my weight is 120 kg. How do I loose weight?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 887, "prompt": "Which optional subjects can I choose for the IAS exam?", "group_id": 53671, "kind": "new"}
+{"seq": 888, "prompt": "What are the best movies on Netflix streaming?", "group_id": 32922, "kind": "exact"}
+{"seq": 889, "prompt": "Why is Manaphy complaining?", "group_id": 23402, "kind": "new"}
+{"seq": 890, "prompt": "How can I see my friends chatting on WhatsApp?", "group_id": 262768, "kind": "near_miss", "ref_prompt": "How do I read my friend's WhatsApp chat without taking his phone?", "ref_group_id": 7048}
+{"seq": 891, "prompt": "Is the Macbook pro 2016 overpriced?", "group_id": 1603, "kind": "paraphrase"}
+{"seq": 892, "prompt": "How do I learn math online?", "group_id": 11808, "kind": "exact"}
+{"seq": 893, "prompt": "How can I get rid of my acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 894, "prompt": "How can I make a cv which will impress recruiters with no work experience?", "group_id": 101986, "kind": "new"}
+{"seq": 895, "prompt": "All my answers are collapsed. Can someone tell me why?", "group_id": 3820, "kind": "paraphrase"}
+{"seq": 896, "prompt": "Who hacked Google?", "group_id": 317644, "kind": "near_miss", "ref_prompt": "Can anyone hack Google?", "ref_group_id": 22080}
+{"seq": 897, "prompt": "The power of my specs is -1.5 in the right eye and -2 in the left eye. Should I wear them every time or only when I'm studying?", "group_id": 396107, "kind": "new"}
+{"seq": 898, "prompt": "How long will .01 shot of meth be detectable with a mouthswab test?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 899, "prompt": "What is the lead reason to the rise and fall of Cyrus Mistry?", "group_id": 1003, "kind": "exact"}
+{"seq": 900, "prompt": "What is the QuickBooks payroll tech support number in Washington?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 901, "prompt": "What are the best ways to get rid of acne?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 902, "prompt": "I am on a Tier 4 Student Visa which expires on a month. Can I return to the UK for a week though my course has now finished?", "group_id": 112735, "kind": "new"}
+{"seq": 903, "prompt": "How do I lose my weight from 58 to 50 kgs?", "group_id": 91, "kind": "exact"}
+{"seq": 904, "prompt": "How can I lose 10 Kilos?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 905, "prompt": "What is the most impressive joke you've ever heard or read?", "group_id": 210150, "kind": "near_miss", "ref_prompt": "What is the funniest joke you've ever heard or read?", "ref_group_id": 1431}
+{"seq": 906, "prompt": "Which is better PS4 or Xbox one?", "group_id": 4979, "kind": "paraphrase"}
+{"seq": 907, "prompt": "What is your opinion of the first 2016 presidential debate?", "group_id": 4368, "kind": "exact"}
+{"seq": 908, "prompt": "Why is a honeymoon called a honeymoon?", "group_id": 49380, "kind": "new"}
+{"seq": 909, "prompt": "What is the best way to lose weight and not gain it back?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 910, "prompt": "How is TCS BPO for a fresher?", "group_id": 48970, "kind": "near_miss", "ref_prompt": "How is TCS for fresher?", "ref_group_id": 41332}
+{"seq": 911, "prompt": "What is going to be Modi s next step against disproportionate properties and assets?", "group_id": 16358, "kind": "paraphrase"}
+{"seq": 912, "prompt": "How can i make money online easily?", "group_id": 179, "kind": "exact"}
+{"seq": 913, "prompt": "What are you really selling or buying in the currency market?", "group_id": 42584, "kind": "new"}
+{"seq": 914, "prompt": "How do I prepare for CAT 2017 (BBA student)?", "group_id": 8538, "kind": "paraphrase"}
+{"seq": 915, "prompt": "Can we store the energy from lightining?", "group_id": 30027, "kind": "new"}
+{"seq": 916, "prompt": "What are ways of earning money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 917, "prompt": "How can you delete all your pictures from Instagram?", "group_id": 131478, "kind": "near_miss", "ref_prompt": "How can I delete an old Instagram account if I don't know the password for it?", "ref_group_id": 10349}
+{"seq": 918, "prompt": "What will be the effect of banning 500 and 1000 Rs notes on real estate sector in India? Can we expect sharp fall in prices in short/long term?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 919, "prompt": "What would U.S.–Russia relations be like today if Russia had signed the Maastricht Treaty in 1991?", "group_id": 355100, "kind": "new"}
+{"seq": 920, "prompt": "Why set max telecast movie Suryavanshan on every week?", "group_id": 7753, "kind": "exact"}
+{"seq": 921, "prompt": "How long meth stay in system?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 922, "prompt": "What is your view on Indian Special Forces carrying out surgical strike in PoK?", "group_id": 17838, "kind": "new"}
+{"seq": 923, "prompt": "Which is the best programming language to learn for beginners?", "group_id": 291189, "kind": "near_miss", "ref_prompt": "What is a good first programming language?", "ref_group_id": 1395}
+{"seq": 924, "prompt": "What is Quickbooks Proadvisor?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 925, "prompt": "How good are Planet Audio amps?", "group_id": 111936, "kind": "new"}
+{"seq": 926, "prompt": "Should people over 88 not be allowed to vote?", "group_id": 9129, "kind": "exact"}
+{"seq": 927, "prompt": "How do I beat boredom?", "group_id": 535, "kind": "paraphrase"}
+{"seq": 928, "prompt": "How can I earn money part time online?", "group_id": 179, "kind": "exact"}
+{"seq": 929, "prompt": "How long will meth stay in my system if I inject it?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 930, "prompt": "What can I do in Cancun?", "group_id": 11763, "kind": "new"}
+{"seq": 931, "prompt": "What will be the impact on real estate by banning 500 and 1000 rupee notes from India?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 932, "prompt": "What is the journal entry for selling computer?", "group_id": 99913, "kind": "near_miss", "ref_prompt": "What is a journal entry?", "ref_group_id": 264566}
+{"seq": 933, "prompt": "Why does Quora attribute every question that needs editing to me, just because I answered it?", "group_id": 5645, "kind": "paraphrase"}
+{"seq": 934, "prompt": "Will the fight between the U.S. & Russia end like what is shown in the video below?", "group_id": 141579, "kind": "near_miss", "ref_prompt": "What would U.S.–Russia relations be like today if Russia had signed the Maastricht Treaty in 1991?", "ref_group_id": 355100}
+{"seq": 935, "prompt": "What is the best text editor?", "group_id": 106774, "kind": "new"}
+{"seq": 936, "prompt": "What are best tips for weight loss?", "group_id": 91, "kind": "exact"}
+{"seq": 937, "prompt": "How do I reduce my weight?", "group_id": 91, "kind": "exact"}
+{"seq": 938, "prompt": "Was Melania Trump website hacked?", "group_id": 87959, "kind": "new"}
+{"seq": 939, "prompt": "How do people earn billions from home using simple Uber app hack?", "group_id": 362, "kind": "paraphrase"}
+{"seq": 940, "prompt": "Is Donald Trump likely to win the 2016 election (late 2015 / early 2016)?", "group_id": 635, "kind": "paraphrase"}
+{"seq": 941, "prompt": "What is make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 942, "prompt": "I'm not able to add a caption along with my photos on Instagram. What should I do?", "group_id": 168429, "kind": "near_miss", "ref_prompt": "How can you delete all your pictures from Instagram?", "ref_group_id": 131478}
+{"seq": 943, "prompt": "What is the most valuable programming language for the future to learn?", "group_id": 1395, "kind": "exact"}
+{"seq": 944, "prompt": "How many cities and towns were in the United States in 1776?", "group_id": 420741, "kind": "new"}
+{"seq": 945, "prompt": "What's the best way to learn general programming?", "group_id": 15022, "kind": "paraphrase"}
+{"seq": 946, "prompt": "How can I get rid of acne and its effect?", "group_id": 2006, "kind": "paraphrase"}
+{"seq": 947, "prompt": "How will Trump supporters feel if Trump fails to deliver his promises such as building a wall and repealing Obamacare?", "group_id": 5363, "kind": "new"}
+{"seq": 948, "prompt": "How did you cure your acne?", "group_id": 2006, "kind": "exact"}
+{"seq": 949, "prompt": "What will happen if there is a war between India and Pakistan?", "group_id": 7646, "kind": "paraphrase"}
+{"seq": 950, "prompt": "How can I lose 20-30 Kg in a year?", "group_id": 341134, "kind": "near_miss", "ref_prompt": "How do I lose 20-30 kg?", "ref_group_id": 91}
+{"seq": 951, "prompt": "How do I get over someone special to me?", "group_id": 13475, "kind": "new"}
+{"seq": 952, "prompt": "How can I make a question in Quora?", "group_id": 130, "kind": "exact"}
+{"seq": 953, "prompt": "How do I lose 25 kg by exercise?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 954, "prompt": "Can you wear a pink skirt in the winter?", "group_id": 370153, "kind": "new"}
+{"seq": 955, "prompt": "What is the most successful way of loosing weight, lasting forever?", "group_id": 91, "kind": "paraphrase"}
+{"seq": 956, "prompt": "How can I delete my Instagram account if I don't know my old password or email?", "group_id": 29666, "kind": "paraphrase"}
+{"seq": 957, "prompt": "How can I make money online quickly and easily?", "group_id": 179, "kind": "exact"}
+{"seq": 958, "prompt": "TCS for freshers?", "group_id": 41332, "kind": "near_miss", "ref_prompt": "How is TCS BPO for a fresher?", "ref_group_id": 48970}
+{"seq": 959, "prompt": "What will be the effect on real estate sector after demonetization of currency in India?", "group_id": 1519, "kind": "paraphrase"}
+{"seq": 960, "prompt": "Why did Hudson Bay area of the Canada has 4% less gravity than the rest of the world?", "group_id": 59177, "kind": "new"}
+{"seq": 961, "prompt": "What is the best joke that you ever said to one of your family members?", "group_id": 150742, "kind": "near_miss", "ref_prompt": "What is the funniest joke you've ever heard or read?", "ref_group_id": 1431}
+{"seq": 962, "prompt": "What is the easy way to make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 963, "prompt": "How do I create a URL on Quora blogs?", "group_id": 18500, "kind": "paraphrase"}
+{"seq": 964, "prompt": "What is the most disturbing dream you have had?", "group_id": 42062, "kind": "new"}
+{"seq": 965, "prompt": "How do I prepare for CAT 2017 from August 2016?", "group_id": 8538, "kind": "exact"}
+{"seq": 966, "prompt": "What is your favourite Kannada word/phrase? Why?", "group_id": 277250, "kind": "new"}
+{"seq": 967, "prompt": "How long does crystal meth stay in your system?", "group_id": 1745, "kind": "paraphrase"}
+{"seq": 968, "prompt": "How do I reduce my waist size from 40 to 32?", "group_id": 34310, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 969, "prompt": "How do I make money online without spending money?", "group_id": 1255, "kind": "exact"}
+{"seq": 970, "prompt": "What is the best Quickbooks technical support number?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 971, "prompt": "How do I Speak English fluently and build vocabulary?", "group_id": 197568, "kind": "new"}
+{"seq": 972, "prompt": "Could Donald Trump be a plant?", "group_id": 6024, "kind": "paraphrase"}
+{"seq": 973, "prompt": "What do developers think about the new MacBook Pro?", "group_id": 1603, "kind": "exact"}
+{"seq": 974, "prompt": "How can I earn money online easily?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 975, "prompt": "What is the process for priority sector lending in India?", "group_id": 224026, "kind": "near_miss", "ref_prompt": "What is the best place in India to visit?", "ref_group_id": 27640}
+{"seq": 976, "prompt": "Can I earn money online?", "group_id": 179, "kind": "exact"}
+{"seq": 977, "prompt": "What are the best ways to overcome boredom?", "group_id": 535, "kind": "paraphrase"}
+{"seq": 978, "prompt": "What would happen if ants disappeared from the Earth?", "group_id": 27864, "kind": "new"}
+{"seq": 979, "prompt": "How did you get away with murder?", "group_id": 1186, "kind": "new"}
+{"seq": 980, "prompt": "How can I start to make money online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 981, "prompt": "How can I start making money from blogging?", "group_id": 3707, "kind": "paraphrase"}
+{"seq": 982, "prompt": "Is Donald Trump likely to win the 2016 election (late 2015 / early 2016)?", "group_id": 635, "kind": "exact"}
+{"seq": 983, "prompt": "What do dreams about tornadoes mean?", "group_id": 145967, "kind": "new"}
+{"seq": 984, "prompt": "If Donald Trump wins presidential election, what will happen?", "group_id": 679, "kind": "near_miss", "ref_prompt": "Is Donald Trump likely to win the 2016 election (late 2015 / early 2016)?", "ref_group_id": 635}
+{"seq": 985, "prompt": "What is the most funny joke you have ever heard?", "group_id": 1431, "kind": "paraphrase"}
+{"seq": 986, "prompt": "What is the best QuickBooks support number in Arkansas?", "group_id": 2693, "kind": "paraphrase"}
+{"seq": 987, "prompt": "What are some sure signs that a boy likes you?", "group_id": 17845, "kind": "new"}
+{"seq": 988, "prompt": "How should I get rid of extra fat?", "group_id": 91, "kind": "exact"}
+{"seq": 989, "prompt": "How can I loose 10 kgs in 40 days?", "group_id": 51575, "kind": "near_miss", "ref_prompt": "What are the best ways to lose weight?", "ref_group_id": 91}
+{"seq": 990, "prompt": "How do I see who viewed my instagram videos?", "group_id": 552, "kind": "paraphrase"}
+{"seq": 991, "prompt": "What is foriegner prison like in Saudi Arabia?", "group_id": 49693, "kind": "new"}
+{"seq": 992, "prompt": "Will India fight a war with Pakistan?", "group_id": 3077, "kind": "paraphrase"}
+{"seq": 993, "prompt": "What's the best plan to lose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 994, "prompt": "What is a good tool for automated testing for mobile apps?", "group_id": 430, "kind": "paraphrase"}
+{"seq": 995, "prompt": "What will Donald Trump's response be if he doesn't win the 2016 presidential election?", "group_id": 437664, "kind": "near_miss", "ref_prompt": "Is Donald Trump likely to win the 2016 election (late 2015 / early 2016)?", "ref_group_id": 635}
+{"seq": 996, "prompt": "What's the point of not swearing in front of children?", "group_id": 427085, "kind": "new"}
+{"seq": 997, "prompt": "How should I loose weight?", "group_id": 91, "kind": "exact"}
+{"seq": 998, "prompt": "What is something interesting about Raja Raja Chola who once ruled South Asia?", "group_id": 154219, "kind": "new"}
+{"seq": 999, "prompt": "Am not starting big? How can I make $1000 per month online?", "group_id": 179, "kind": "paraphrase"}
+{"seq": 1000, "prompt": "What is the best way for making money online?", "group_id": 179, "kind": "paraphrase"}
