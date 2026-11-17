@@ -1,0 +1,16 @@
+# E6 (stretch): which eviction policy keeps the most value?
+# LRU, TTL and cost-aware at a small fixed capacity so eviction really happens.
+# Baseline: LRU. Main plot: hit rate and cost saved per policy.
+name: e6
+stream: data/stream_default.jsonl
+repeats: 3
+load:
+  users: 4
+  user_rps: 0
+base:
+  recorded_latency_scale: 0
+  capacity_entries: 2000
+settings:
+  - { name: lru, config: { eviction: lru } }
+  - { name: ttl, config: { eviction: ttl, ttl_seconds: 60 } }
+  - { name: cost_aware, config: { eviction: cost_aware } }

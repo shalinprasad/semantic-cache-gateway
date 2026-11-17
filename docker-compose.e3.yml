@@ -1,0 +1,13 @@
+# Adds a 4th cache node for experiment E3 (throughput vs nodes):
+#   docker compose -f docker-compose.yml -f docker-compose.e3.yml up -d --build
+services:
+  gateway:
+    environment:
+      CACHE_NODES: "node-1=http://cache-node-1:8101,node-2=http://cache-node-2:8102,node-3=http://cache-node-3:8103,node-4=http://cache-node-4:8104"
+    depends_on: [cache-node-4]
+  cache-node-4:
+    build: { context: ., dockerfile: cache_node/Dockerfile }
+    container_name: cache-node-4
+    volumes: ["./config:/app/config:ro"]
+    environment: { NODE_ID: node-4, PORT: "8104" }
+    ports: ["8104:8104"]

@@ -1,0 +1,16 @@
+# E4 (stretch): do hot keys unbalance shards?
+# Plain consistent hashing vs hot-entry replication on a skewed stream (Zipf 1.4).
+# Main plot: requests per shard, max/mean ratio.
+# Needs: python -m workloads.build_stream --name zipf14 --zipf 1.4
+name: e4
+stream: data/stream_zipf14.jsonl
+repeats: 3
+load:
+  users: 20
+  user_rps: 0
+base:
+  recorded_latency_scale: 0
+  replication_n: 1    # one home shard per cluster makes the imbalance visible
+settings:
+  - { name: plain_ring, config: { hot_replication: false } }
+  - { name: hot_replication, config: { hot_replication: true } }

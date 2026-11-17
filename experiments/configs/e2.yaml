@@ -1,0 +1,30 @@
+# E2 (MVR): how much latency and cost do cache + router save?
+# Cache on/off x router on/off. Baseline: no cache, every request to one model.
+# Main plot: p50/p99 latency bars and cost bars.
+#
+# Replays recorded answers at their recorded latency, so the stream must be covered by
+# data/answers.jsonl (python -m workloads.record_answers --streams <this stream>).
+# The two "small_*" settings need only the small model; the router settings need both.
+# For live end-to-end numbers, restart the gateway with LLM__MODE=live and re-run.
+name: e2
+stream: data/stream_e2.jsonl      # head -1000 data/stream_default.jsonl
+repeats: 3
+load:
+  users: 200          # 200 users x 0.1 req/s = 20 req/s. Many slow users, because a user
+  user_rps: 0.1       # waits for its answer and an LLM answer takes several seconds.
+base:
+  recorded_latency_scale: 1.0
+settings:
+  - name: small_no_cache          # baseline: every request to the small model
+    config: { router_enabled: false, default_model: small }
+    request: { bypass_cache: true }
+  - name: small_with_cache
+    config: { router_enabled: false, default_model: small }
+  - name: large_no_cache
+    config: { router_enabled: false, default_model: large }
+    request: { bypass_cache: true }
+  - name: router_only
+    config: { router_enabled: true }
+    request: { bypass_cache: true }
+  - name: cache_and_router
+    config: { router_enabled: true }

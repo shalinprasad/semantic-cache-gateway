@@ -1,0 +1,26 @@
+# E3 (stretch): does throughput scale with nodes?
+# 1, 2, 4 nodes x Zipf skew. Baseline: 1 node. Main plot: throughput vs nodes.
+#
+# Needs the 4th node:  docker compose -f docker-compose.yml -f docker-compose.e3.yml up -d
+# and the streams:     python -m workloads.build_stream --name zipf06 --zipf 0.6
+#                      python -m workloads.build_stream --name zipf10 --zipf 1.0
+#                      python -m workloads.build_stream --name zipf14 --zipf 1.4
+name: e3
+stream: data/stream_zipf10.jsonl
+repeats: 3
+load:
+  users: 50
+  user_rps: 0         # closed loop, no wait: measures max throughput
+base:
+  recorded_latency_scale: 0
+  replication_n: 1    # one copy, so adding nodes adds capacity
+settings:
+  - { name: nodes1_zipf0.6, stream: data/stream_zipf06.jsonl, config: { nodes: [node-1] } }
+  - { name: nodes2_zipf0.6, stream: data/stream_zipf06.jsonl, config: { nodes: [node-1, node-2] } }
+  - { name: nodes4_zipf0.6, stream: data/stream_zipf06.jsonl, config: { nodes: [node-1, node-2, node-3, node-4] } }
+  - { name: nodes1_zipf1.0, stream: data/stream_zipf10.jsonl, config: { nodes: [node-1] } }
+  - { name: nodes2_zipf1.0, stream: data/stream_zipf10.jsonl, config: { nodes: [node-1, node-2] } }
+  - { name: nodes4_zipf1.0, stream: data/stream_zipf10.jsonl, config: { nodes: [node-1, node-2, node-3, node-4] } }
+  - { name: nodes1_zipf1.4, stream: data/stream_zipf14.jsonl, config: { nodes: [node-1] } }
+  - { name: nodes2_zipf1.4, stream: data/stream_zipf14.jsonl, config: { nodes: [node-1, node-2] } }
+  - { name: nodes4_zipf1.4, stream: data/stream_zipf14.jsonl, config: { nodes: [node-1, node-2, node-3, node-4] } }

@@ -1,0 +1,27 @@
+# E5 (MVR): what happens when a node dies mid-load?
+# 5-minute run at 20 req/s; node-2 stops at minute 2 and starts at minute 3.5.
+# Varies N and (W, R). Baseline: N = 1. Main plot: hit rate and errors over time.
+name: e5
+stream: data/stream_default.jsonl
+repeats: 3
+load:
+  users: 20
+  user_rps: 1
+  run_time_s: 300
+base:
+  recorded_latency_scale: 1.0
+failure:
+  target: cache-node-2          # docker container name
+  node_id: node-2
+  stop_at_s: 120
+  start_at_s: 210
+settings:
+  - { name: n1_w1_r1, config: { replication_n: 1, write_quorum_w: 1, read_quorum_r: 1 } }
+  - { name: n2_w1_r1, config: { replication_n: 2, write_quorum_w: 1, read_quorum_r: 1 } }
+  - { name: n2_w2_r1, config: { replication_n: 2, write_quorum_w: 2, read_quorum_r: 1 } }
+  - { name: n2_w1_r2, config: { replication_n: 2, write_quorum_w: 1, read_quorum_r: 2 } }
+  - { name: n2_w2_r2, config: { replication_n: 2, write_quorum_w: 2, read_quorum_r: 2 } }
+  - { name: n3_w1_r1, config: { replication_n: 3, write_quorum_w: 1, read_quorum_r: 1 } }
+  - { name: n3_w2_r1, config: { replication_n: 3, write_quorum_w: 2, read_quorum_r: 1 } }
+  - { name: n3_w1_r2, config: { replication_n: 3, write_quorum_w: 1, read_quorum_r: 2 } }
+  - { name: n3_w2_r2, config: { replication_n: 3, write_quorum_w: 2, read_quorum_r: 2 } }

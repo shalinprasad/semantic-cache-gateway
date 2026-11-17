@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: gateway
+    static_configs:
+      - targets: ["gateway:8000"]
+  - job_name: cache-nodes
+    static_configs:
+      - targets: ["cache-node-1:8101", "cache-node-2:8102", "cache-node-3:8103"]

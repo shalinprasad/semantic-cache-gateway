@@ -1,0 +1,14 @@
+# E1 (MVR): how does τ trade hit rate against wrong hits?
+# Baseline: an exact-match cache. Main plot: hit rate vs wrong-hit rate curve.
+name: e1
+stream: data/stream_default.jsonl
+repeats: 3
+load:
+  users: 4            # low concurrency keeps the replay close to stream order
+  user_rps: 0         # no wait: latency is not measured here
+base:
+  recorded_latency_scale: 0   # replay recorded answers without sleeping
+sweep: { param: threshold, prefix: tau, from: 0.70, to: 0.98, step: 0.02 }
+settings:
+  - name: exact_match
+    config: { cache_mode: exact }

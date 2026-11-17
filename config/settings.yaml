@@ -1,0 +1,56 @@
+# Every tunable lives here. Any value can be overridden by an env var using
+# "__" for nesting, e.g. CACHE__THRESHOLD=0.9 or LLM__MODE=recorded.
+embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  dim: 384
+  torch_threads: 1         # gateway: PyTorch threads per embed (0 = PyTorch default)
+  workers: 4               # gateway: concurrent embeds
+clusters:
+  k: 64
+  centroids_path: data/centroids.npy
+cache:
+  mode: semantic           # semantic | exact (exact = E1 baseline: same text only)
+  threshold: 0.85          # τ
+  replication_n: 2
+  write_quorum_w: 1
+  read_quorum_r: 1
+  virtual_nodes: 100
+  node_timeout_ms: 200
+  health_interval_s: 2
+  health_failures_to_down: 3
+  capacity_entries: 50000
+  eviction: lru            # lru | ttl | cost_aware
+  ttl_seconds: 86400
+  ttl_sweep_s: 30
+  hnsw_m: 16
+  hnsw_ef_construction: 200
+  hnsw_ef: 50
+  max_hints_per_node: 100000
+  probe_second_cluster: false   # fallback for boundary misses
+  shard_thresholds_path: ""     # stretch: per-shard τ JSON from fit_clusters.py --tune-thresholds
+  hot_replication: false        # stretch (E4): spread hot clusters over every node
+  hot_share: 0.05               # a cluster is hot above this share of recent lookups
+router:
+  enabled: true
+  type: rules              # rules | classifier
+  default_model: small
+  max_easy_words: 25
+  threshold: 0.5
+  model_path: data/router.joblib
+  hard_words: [explain, why, compare, difference, analyze, design, code, write,
+               step by step, pros and cons, prove]
+llm:
+  mode: live               # live | recorded
+  small: { provider: ollama, model: "qwen2.5:1.5b" }
+  large: { provider: ollama, model: "llama3.1:8b" }
+  recorded_path: data/answers.jsonl
+  recorded_latency_scale: 1.0   # multiply recorded latency when replaying (0 = no sleep)
+  timeout_s: 120
+  max_tokens: 256
+stream:                    # defaults for workloads/build_stream.py
+  queries: 10000
+  zipf_s: 1.0              # group popularity skew; E3/E4 use 0.6, 1.0, 1.4
+  shares: { exact: 0.20, paraphrase: 0.40, near_miss: 0.15, new: 0.25 }
+prices_usd_per_1k_tokens:   # PLACEHOLDERS: look up current public API rates, cite in the report
+  small: { input: 0.0001, output: 0.0002 }
+  large: { input: 0.00015, output: 0.0006 }
