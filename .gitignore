@@ -1,4 +1,4 @@
-results/.local_stack/
+results/.local_stack/**/*.pid
 .env
 .venv/
 __pycache__/

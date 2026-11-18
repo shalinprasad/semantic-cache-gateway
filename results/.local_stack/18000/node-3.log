@@ -1,0 +1,2 @@
+2026-11-17 06:54:59,572 INFO cache_node: node-3 up: capacity=50000 eviction=lru
+2026-11-17 08:22:55,422 INFO cache_node: node-3 up: capacity=50000 eviction=lru

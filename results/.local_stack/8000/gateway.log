@@ -1,0 +1,9 @@
+2026-11-17 06:55:05,953 INFO sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-11-17 06:55:09,224 INFO gateway: gateway up: nodes=['node-1', 'node-2', 'node-3'] N=2 W=1 R=1 tau=0.85 llm=live
+2026-11-17 11:03:45,768 INFO sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-11-17 11:03:47,338 INFO gateway: gateway up: nodes=['node-1', 'node-2', 'node-3'] N=2 W=1 R=1 tau=0.85 llm=live
+/Users/admin/.local/share/uv/python/cpython-3.11.16-macos-x86_64-none/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+2026-11-17 11:15:45,300 INFO sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-11-17 11:15:46,884 INFO gateway: gateway up: nodes=['node-1', 'node-2', 'node-3'] N=2 W=1 R=1 tau=0.85 llm=live
+2026-11-17 11:21:49,114 WARNING gateway.pipeline: LLM large failed: ollama llama3.1:8b: HTTPStatusError("Client error '404 Not Found' for url 'http://localhost:11434/api/generate'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404")
