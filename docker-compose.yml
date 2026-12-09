@@ -11,7 +11,7 @@ services:
     ports: ["8000:8000"]
     environment:
       CACHE_NODES: "node-1=http://cache-node-1:8101,node-2=http://cache-node-2:8102,node-3=http://cache-node-3:8103"
-      OLLAMA_URL: "http://ollama:11434"
+      OLLAMA_URL: "${GATEWAY_OLLAMA_URL:-http://ollama:11434}"
       OTEL_EXPORTER_OTLP_ENDPOINT: "http://jaeger:4317"
       LLM__MODE: "${LLM__MODE:-live}"
       LLM__RECORDED_LATENCY_SCALE: "${LLM__RECORDED_LATENCY_SCALE:-1.0}"

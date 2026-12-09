@@ -29,6 +29,8 @@ class RuntimeConfig:
     hot_replication: bool = False
     hot_share: float = 0.05
     shard_thresholds: dict[int, float] = field(default_factory=dict)  # stretch: per-shard τ
+    # What was loaded at startup; /admin/config switches it on and off (E7).
+    loaded_shard_thresholds: dict[int, float] = field(default_factory=dict, repr=False)
 
     @classmethod
     def from_settings(cls, s: Settings) -> RuntimeConfig:
@@ -53,6 +55,7 @@ class RuntimeConfig:
             hot_replication=s.cache.hot_replication,
             hot_share=s.cache.hot_share,
             shard_thresholds=shard_thresholds,
+            loaded_shard_thresholds=dict(shard_thresholds),
         )
 
     def threshold_for(self, cluster_id: int) -> float:
@@ -60,14 +63,19 @@ class RuntimeConfig:
 
     def apply(self, req: AdminConfigRequest) -> None:
         for name, value in req.model_dump(
-            exclude_none=True, exclude={"nodes", "recorded_latency_scale"}
+            exclude_none=True, exclude={"nodes", "recorded_latency_scale", "use_shard_thresholds"}
         ).items():
             setattr(self, name, value)
-        if req.threshold is not None:
+        if req.use_shard_thresholds is not None:
+            self.shard_thresholds = (
+                dict(self.loaded_shard_thresholds) if req.use_shard_thresholds else {}
+            )
+        elif req.threshold is not None:
             # An explicit global τ (e.g. the E1 sweep) replaces any per-shard values.
             self.shard_thresholds = {}
 
     def as_dict(self) -> dict:
         out = asdict(self)
         out["shard_thresholds"] = len(self.shard_thresholds)
+        out["loaded_shard_thresholds"] = len(self.loaded_shard_thresholds)
         return out

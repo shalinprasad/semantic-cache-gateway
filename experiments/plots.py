@@ -199,7 +199,7 @@ def plot_e5(summary: pd.DataFrame, exp_dir: Path):
     return fig
 
 
-# --------------------------------------------------------------------------- E3, E4, E6
+# --------------------------------------------------------------------------- E3, E4, E6, E7
 
 
 def plot_e3(summary: pd.DataFrame, exp_dir: Path):
@@ -257,19 +257,44 @@ def plot_e6(summary: pd.DataFrame, exp_dir: Path):
     return fig
 
 
+def plot_e7(summary: pd.DataFrame, exp_dir: Path):
+    hit, wrong = agg(summary, "hit_rate"), agg(summary, "wrong_hit_rate")
+    fig, ax = plt.subplots(figsize=(7.5, 5))
+    e1 = exp_dir.parent / "e1" / "summary.csv"
+    if e1.exists():
+        e1_summary = pd.read_csv(e1)
+        h1, w1 = agg(e1_summary, "hit_rate"), agg(e1_summary, "wrong_hit_rate")
+        sweep = [s for s in h1.index if s.startswith("tau_")]
+        ax.plot(w1.loc[sweep, "mean"] * 100, h1.loc[sweep, "mean"] * 100, color=MUTED,
+                marker=".", label="E1: one global τ, swept")  # fmt: skip
+    for i, s in enumerate(hit.index):
+        ax.errorbar([wrong.loc[s, "mean"] * 100], [hit.loc[s, "mean"] * 100],
+                    xerr=[[wrong.loc[s, "lo"] * 100], [wrong.loc[s, "hi"] * 100]],
+                    yerr=[[hit.loc[s, "lo"] * 100], [hit.loc[s, "hi"] * 100]],
+                    color=SERIES[i % len(SERIES)], marker="D", capsize=2, label=pretty(s))  # fmt: skip
+    ax.set_xlabel("Wrong-hit rate (% of requests, upper bound)")
+    ax.set_ylabel("Hit rate (% of requests)")
+    ax.set_title("E7: global vs per-shard threshold")
+    ax.legend(loc="lower right")
+    note(fig, summary)
+    return fig
+
+
 PLOTTERS = {
     "e1": plot_e1,
     "e2": plot_e2,
+    "e2_live": plot_e2,
     "e3": plot_e3,
     "e4": plot_e4,
     "e5": plot_e5,
     "e6": plot_e6,
+    "e7": plot_e7,
 }
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("experiments", nargs="*", help="e1 ... e6 (default: all with results)")
+    ap.add_argument("experiments", nargs="*", help="e1 ... e7, e2_live (default: all with results)")
     ap.add_argument("--results-dir", type=Path, default=RESULTS_DIR)
     args = ap.parse_args()
 

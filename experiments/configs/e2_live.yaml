@@ -1,0 +1,14 @@
+# E2 live: real Ollama calls, small model, cache off vs on. Gateway in LLM__MODE=live.
+# Low concurrency because a CPU-only Ollama answers one request at a time.
+name: e2_live
+stream: data/stream_e2.jsonl
+repeats: 3
+load:
+  users: 2
+  user_rps: 0
+settings:
+  - name: small_no_cache
+    config: { router_enabled: false, default_model: small }
+    request: { bypass_cache: true }
+  - name: small_with_cache
+    config: { router_enabled: false, default_model: small }

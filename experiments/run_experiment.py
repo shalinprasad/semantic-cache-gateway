@@ -41,6 +41,7 @@ def baseline_config(settings: Settings, nodes: list[str]) -> dict:
         "router_enabled": r.enabled, "default_model": r.default_model, "eviction": c.eviction,
         "capacity_entries": c.capacity_entries, "ttl_seconds": c.ttl_seconds,
         "probe_second_cluster": c.probe_second_cluster, "hot_replication": c.hot_replication,
+        "use_shard_thresholds": False,
         "recorded_latency_scale": settings.llm.recorded_latency_scale, "nodes": nodes,
     }  # fmt: skip
 

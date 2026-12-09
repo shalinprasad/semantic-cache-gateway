@@ -112,4 +112,5 @@ class AdminConfigRequest(BaseModel):
     nodes: list[str] | None = None  # which configured nodes are in the ring
     probe_second_cluster: bool | None = None
     hot_replication: bool | None = None
+    use_shard_thresholds: bool | None = None  # stretch: per-shard τ on/off (needs a loaded file)
     recorded_latency_scale: float | None = Field(default=None, ge=0.0)  # llm.mode recorded only

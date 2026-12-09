@@ -1,0 +1,14 @@
+# E7 (stretch): one global τ vs a tuned τ per shard (cluster).
+# The gateway must start with CACHE__SHARD_THRESHOLDS_PATH=data/shard_thresholds.json.
+name: e7
+stream: data/stream_default.jsonl
+repeats: 3
+load:
+  users: 4
+  user_rps: 0
+base:
+  recorded_latency_scale: 0
+settings:
+  - { name: global_0.85, config: { threshold: 0.85, use_shard_thresholds: false } }
+  - { name: global_0.90, config: { threshold: 0.90, use_shard_thresholds: false } }
+  - { name: per_shard, config: { threshold: 0.85, use_shard_thresholds: true } }
