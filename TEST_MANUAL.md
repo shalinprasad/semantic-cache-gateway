@@ -109,7 +109,7 @@ editing CSVs. Plot with `python -m experiments.plots <exp>`, which writes
 | E5 | 3 nodes, recorded | `python -m experiments.run_experiment experiments/configs/e5_quick.yaml` (`--local-stack` without Docker) | 15 | ~65 min |
 | E3 | 4 nodes, recorded | `python -m experiments.run_experiment experiments/configs/e3.yaml` | 27 | ~20 min |
 | E7 | 4 nodes, recorded, shard thresholds loaded | `python -m experiments.run_experiment experiments/configs/e7.yaml --limit 4000` | 9 | ~20 min |
-| E6 | 4 nodes, recorded | `python -m experiments.run_experiment experiments/configs/e6.yaml --limit 4000` (not run yet) | 9 | ~15 min |
+| E6 | 4 nodes, recorded | `python -m experiments.run_experiment experiments/configs/e6.yaml` (full stream) | 9 | ~20 min |
 | E4 | 4 nodes, recorded | `python -m experiments.run_experiment experiments/configs/e4.yaml` | 6 | ~10 min |
 | E2 live | live, Ollama with `qwen2.5:1.5b` | `python -m experiments.run_experiment experiments/configs/e2_live.yaml --limit 60` | 6 | ~25 min on a Mac GPU |
 
@@ -125,6 +125,8 @@ Checks after every experiment:
   gateway's CPU saturates before the nodes do, throughput stays flat as nodes are added.
 - E7: whether `per_shard` gets a higher `hit_rate` than `global_0.85` at a similar or
   lower `wrong_hit_rate`.
+- E6: every node reaches its 2,000-entry cap (`curl localhost:810{1..4}/stats` shows
+  `evictions` > 0), otherwise the policies can't differ.
 
 ### Measured results (Dec 8 2026, M3 MacBook, Colima VM with 4 CPUs)
 
@@ -148,6 +150,9 @@ re-running.
 | E7 | global_0.85 | 4,000 | 0 | 45.8% | ~40 ms | — | 4.2% wrong hits, precision 0.91, recall 0.69 |
 | E7 | global_0.90 | 4,000 | 0 | 37.2% | ~47 ms | — | 2.1% wrong hits, precision 0.94, recall 0.58 |
 | E7 | per_shard | 4,000 | 0 | 31.1% | ~50 ms | — | 1.3% wrong hits, precision 0.96, recall 0.49 |
+| E6 | lru | 10,000 | 0 | 45.6% | 33 ms | — | cost saved $0.0615, 4.2% wrong hits |
+| E6 | ttl (60 s) | 10,000 | 0 | 41.8% | 36 ms | — | cost saved $0.0540, 3.9% wrong hits |
+| E6 | cost_aware | 10,000 | 0 | 45.8% | 37 ms | — | cost saved $0.0624, 4.2% wrong hits |
 
 Notes for reading them:
 
@@ -164,6 +169,11 @@ Notes for reading them:
 - E5 replays answers with no LLM delay, so its latency covers the gateway and cache only.
   No setting failed a request, not even W = 2 or R = 2: when a quorum can't be reached, the
   gateway treats the lookup as a miss and calls the LLM instead of returning an error.
+- E6 runs the full 10,000-request stream: with `--limit 4000` the nodes stay under the
+  2,000-entry cap and nothing is evicted. Only 1,904 of the 10,000 requests have a recorded
+  answer; the rest get a short placeholder, so the cost figures are approximate. LRU and
+  TTL hit rates don't depend on the answer text; cost-aware's do, because it ranks entries
+  by answer cost and size.
 - E5 `n1_w1_r1` and `n2_w1_r1` were re-run on the 4-node stack with node-4 left out of the
   ring (`nodes: [node-1, node-2, node-3]`), after an overlapping live run had slowed the
   first attempt. The other E5 settings ran on the 3-node stack.
